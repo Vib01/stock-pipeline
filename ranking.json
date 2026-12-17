@@ -1,179 +1,157 @@
 {
-  "last_updated": "2026-12-16T21:39:43Z",
-  "market_status": "closed",
+  "last_updated": "2026-12-17T18:19:48Z",
+  "market_status": "open",
   "rankings": [
     {
-      "ticker": "UNH",
+      "ticker": "JPM",
       "rank": 1,
-      "prob_up": 0.7924,
-      "sentiment_norm": 0.6888,
-      "final_score": 0.7614,
-      "price": 338.88,
-      "change_pct": 1.19,
+      "prob_up": 0.7648,
+      "sentiment_norm": 0.6786,
+      "final_score": 0.739,
+      "price": 301.21,
+      "change_pct": 2.87,
       "sparkline": [],
       "headlines": [
         {
-          "title": "UnitedHealth's 2027 Targets Mark 'Solid' Starting Point, Truist Says",
-          "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-apos-2027-targets-mark-190105593.html?.tsrc=rss",
-          "score": 0.296
-        },
-        {
-          "title": "UnitedHealth Sees 2027 Earnings Above $23.50, Ahead of Wall Street",
-          "url": "https://247wallst.com/investing/2026/12/16/unitedhealth-sees-2027-earnings-above-23-50-ahead-of-wall-street/?.tsrc=rss",
-          "score": 0.6808
-        },
-        {
-          "title": "UnitedHealth Stocks Edge Lower as 2027 Revenue Outlook Trails Estimates",
-          "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-stocks-edge-lower-2027-181444924.html?.tsrc=rss",
+          "title": "DOJ blasts JPMorgan, other banks in debanking report",
+          "url": "https://www.bankingdive.com/news/doj-debanking-report-trump-pirro-jpmorgan-capital-one-bofa-wells-td-occ/886188/?.tsrc=rss",
           "score": 0.0
+        },
+        {
+          "title": "J.P. Morgan Private Bank Launches Latest AI Assistant",
+          "url": "https://finance.yahoo.com/technology/ai/articles/j-p-morgan-private-bank-155400364.html?.tsrc=rss",
+          "score": 0.743
+        },
+        {
+          "title": "JPMorgan Chase and Mercury Now Hold 74% of Startup Deposits Tracked by Kruze Consulting",
+          "url": "https://finance.yahoo.com/small-business/articles/jpmorgan-chase-mercury-now-hold-152500276.html?.tsrc=rss",
+          "score": 0.4522
         }
       ]
     },
     {
       "ticker": "GOOGL",
       "rank": 2,
-      "prob_up": 0.7873,
-      "sentiment_norm": 0.6146,
-      "final_score": 0.7355,
-      "price": 266.0,
-      "change_pct": 1.92,
+      "prob_up": 0.7749,
+      "sentiment_norm": 0.6341,
+      "final_score": 0.7326,
+      "price": 278.52,
+      "change_pct": 4.3,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Why AI and cybersecurity are on a collision course",
-          "url": "https://finance.yahoo.com/video/why-ai-and-cybersecurity-are-on-a-collision-course-213514257.html?.tsrc=rss",
-          "score": -0.6124
+          "title": "Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)",
+          "url": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-index.html?.tsrc=rss",
+          "score": 0.5719
         },
         {
-          "title": "2026's Biggest Crypto Shock: The $200 Billion Quantum Scare",
-          "url": "https://www.thestreet.com/crypto/markets/2026s-biggest-crypto-shock-the-200-billion-quantum-scare?.tsrc=rss",
-          "score": -0.9062
+          "title": "SoloRack Rents Whole Mac mini M6 Machines to Developers From 24 Hours, With Mac Studio M5 Ultra Coming Soon",
+          "url": "https://finance.yahoo.com/technology/articles/solorack-rents-whole-mac-mini-180000861.html?.tsrc=rss",
+          "score": 0.4588
         },
         {
-          "title": "Alphabet\u2019s AI Chip Business Could Send GOOGL Stock Back Above $400",
-          "url": "https://finance.yahoo.com/technology/ai/articles/alphabet-ai-chip-business-could-210544139.html?.tsrc=rss",
-          "score": 0.8807
+          "title": "TeraWulf Rises 3% on $5.25 Billion Anthropic-Backed Bond Pricing: \u201cSignificant Positive\u201d",
+          "url": "https://www.tikr.com/blog/terawulf-rises-3-on-5-25-billion-anthropic-backed-bond-pricing-significant-positive?ref=yahoofinance&tlnk=yf-261217-43v24gj9&.tsrc=rss",
+          "score": 0.296
+        }
+      ]
+    },
+    {
+      "ticker": "UNH",
+      "rank": 3,
+      "prob_up": 0.7821,
+      "sentiment_norm": 0.6164,
+      "final_score": 0.7324,
+      "price": 346.49,
+      "change_pct": 2.25,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
+          "url": "https://www.fool.com/investing/2026/12/17/warren-buffett-s-berkshire-once-owned-abbvie-bristol-myers-squibb-and-unitedhealth-here-s-the-one-most-worth-buying-today/?.tsrc=rss",
+          "score": 0.796
+        },
+        {
+          "title": "UnitedHealth's Earnings Growth Set to Accelerate in 2028, RBC Says",
+          "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-apos-earnings-growth-set-165418660.html?.tsrc=rss",
+          "score": 0.7783
+        },
+        {
+          "title": "UnitedHealth Expects \u201cAbout $8 Billion of Returns\u201d From $3.6 Billion of AI, Says Its CFO. Cue Margin Recovery?",
+          "url": "https://www.tikr.com/blog/unitedhealth-expects-about-8-billion-of-returns-from-3-6-billion-of-ai-says-its-cfo-cue-margin-recovery?ref=yahoofinance&tlnk=yf-261217-hhmqpp7w&.tsrc=rss",
+          "score": 0.0
         }
       ]
     },
     {
       "ticker": "NVDA",
-      "rank": 3,
-      "prob_up": 0.8021,
-      "sentiment_norm": 0.5099,
-      "final_score": 0.7144,
-      "price": 123.28,
-      "change_pct": 4.18,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
-          "url": "https://finance.yahoo.com/markets/article/cantor-fitzgerald-releases-fact-sheet-defending-its-deals-ahead-of-lutnicks-testimony-202808988.html?.tsrc=rss",
-          "score": 0.0
-        },
-        {
-          "title": "Nvidia Stock Faces Latest Ugly CEO Revelations",
-          "url": "https://finance.yahoo.com/m/f336fe9c-8f47-36b0-850c-5a225b8b595f/nvidia-stock-faces-latest.html?.tsrc=rss",
-          "score": -0.7906
-        },
-        {
-          "title": "3 AI Chip Stocks Investors Are Considering Beyond Nvidia Stock",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-211441698.html?.tsrc=rss",
-          "score": 0.6901
-        }
-      ]
-    },
-    {
-      "ticker": "JPM",
       "rank": 4,
-      "prob_up": 0.8002,
-      "sentiment_norm": 0.4986,
-      "final_score": 0.7098,
-      "price": 292.01,
-      "change_pct": 0.68,
+      "prob_up": 0.7741,
+      "sentiment_norm": 0.5289,
+      "final_score": 0.7005,
+      "price": 137.64,
+      "change_pct": 10.2,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Beta Bionics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-          "url": "https://finance.yahoo.com/healthcare/articles/beta-bionics-present-45th-annual-211100352.html?.tsrc=rss",
-          "score": 0.4019
+          "title": "Sen. Banks calls for Department of Justice to investigate Nvidia CEO Jensen Huang",
+          "url": "https://finance.yahoo.com/technology/article/sen-banks-calls-for-department-of-justice-to-investigate-nvidia-ceo-jensen-huang-181551756.html?.tsrc=rss",
+          "score": 0.7783
         },
         {
-          "title": "SK hynix Keeps Sliding: Why J.P. Morgan Sees 37% Upside Even If Memory Prices Fall in 2028",
-          "url": "https://www.tikr.com/blog/sk-hynix-keeps-sliding-why-j-p-morgan-sees-49-upside-even-if-memory-prices-fall-in-2028?ref=yahoofinance&tlnk=yf-261216-68rp9rpq&.tsrc=rss",
-          "score": 0.0
+          "title": "Could Nvidia be 'dead money' for a while?",
+          "url": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html?.tsrc=rss",
+          "score": 0.1027
         },
         {
-          "title": "Anthropic Could Become a $1 Trillion Revenue Machine. JPMorgan Sees 5 Years of AI Growth Ahead",
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-could-become-1-trillion-183011102.html?.tsrc=rss",
-          "score": 0.4019
-        }
-      ]
-    },
-    {
-      "ticker": "JNJ",
-      "rank": 5,
-      "prob_up": 0.6249,
-      "sentiment_norm": 0.611,
-      "final_score": 0.6208,
-      "price": 253.5,
-      "change_pct": -0.86,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "Johnson & Johnson (JNJ) Reports Positive Early Data In Rare Blood Cancers",
-          "url": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-reports-positive-191344060.html?.tsrc=rss",
-          "score": 0.9186
-        },
-        {
-          "title": "Johnson & Johnson Is Up 21% in a Year. Morgan Stanley Sees Another 21%",
-          "url": "https://www.tikr.com/blog/johnson-johnson-is-up-19-in-a-year-morgan-stanley-sees-another-21?ref=yahoofinance&tlnk=yf-261216-6xjvx345&.tsrc=rss",
-          "score": -0.3612
-        },
-        {
-          "title": "Johnson & Johnson Just Dropped 11% in a Month. Is It Time to Sell, or Load Up?",
-          "url": "https://www.tikr.com/blog/johnson-johnson-just-dropped-11-in-a-month-is-it-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261216-ggh9qfv6&.tsrc=rss",
-          "score": 0.0
-        }
-      ]
-    },
-    {
-      "ticker": "MA",
-      "rank": 6,
-      "prob_up": 0.493,
-      "sentiment_norm": 0.6874,
-      "final_score": 0.5513,
-      "price": 642.64,
-      "change_pct": 0.62,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "Mastercard (MA) Expands Global AI Card Spend Intelligence for Commercial Payments",
-          "url": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-expands-global-ai-181126761.html?.tsrc=rss",
-          "score": 0.765
-        },
-        {
-          "title": "Can Mastercard Turn AI-Powered Spend Audits Into a Stronger Edge?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/mastercard-turn-ai-powered-spend-161300464.html?.tsrc=rss",
-          "score": 0.6369
-        },
-        {
-          "title": "Forget Visa and Mastercard: These 3 Overlooked Payments Stocks Also Pay Dividends",
-          "url": "https://247wallst.com/investing/2026/12/16/forget-visa-and-mastercard-these-3-overlooked-payments-stocks-also-pay-dividends/?.tsrc=rss",
+          "title": "Attorney General Blanche unaware of immediate Alice Huang charges",
+          "url": "https://finance.yahoo.com/video/attorney-general-blanche-unaware-of-immediate-alice-huang-charges-175441006.html?.tsrc=rss",
           "score": -0.6124
         }
       ]
     },
     {
-      "ticker": "XOM",
-      "rank": 7,
-      "prob_up": 0.4987,
-      "sentiment_norm": 0.6437,
-      "final_score": 0.5422,
-      "price": 146.9,
-      "change_pct": 0.14,
+      "ticker": "MA",
+      "rank": 5,
+      "prob_up": 0.5545,
+      "sentiment_norm": 0.6879,
+      "final_score": 0.5945,
+      "price": 644.79,
+      "change_pct": 0.28,
       "sparkline": [],
       "headlines": [
+        {
+          "title": "Visa vs. Mastercard: Which Payment Stock Looks Better Going Into 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-payment-stock-161500958.html?.tsrc=rss",
+          "score": 0.7096
+        },
+        {
+          "title": "What Is Mastercard Building That Could Lift The Stock?",
+          "url": "https://www.trefis.com/stock/ma/articles/635768/what-is-mastercard-building-that-could-lift-the-stock/2026-12-17?.tsrc=rss",
+          "score": -0.128
+        },
+        {
+          "title": "Mastercard (MA) Expands Global AI Card Spend Intelligence for Commercial Payments",
+          "url": "https://finance.yahoo.com/technology/ai/articles/mastercard-ma-expands-global-ai-181126761.html?.tsrc=rss",
+          "score": 0.765
+        }
+      ]
+    },
+    {
+      "ticker": "XOM",
+      "rank": 6,
+      "prob_up": 0.5161,
+      "sentiment_norm": 0.6585,
+      "final_score": 0.5588,
+      "price": 149.99,
+      "change_pct": 2.17,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "What Is Drawing Fresh Attention To ExxonMobil Holdings (XOM)?",
+          "url": "https://finance.yahoo.com/energy/articles/drawing-fresh-attention-exxonmobil-holdings-160857202.html?.tsrc=rss",
+          "score": 0.743
+        },
         {
           "title": "Is ExxonMobil\u2019s (XOM) 2030 Plan Reason Enough to Hold It for 5 Years?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-xom-2030-plan-reason-012000669.html?.tsrc=rss",
@@ -183,159 +161,240 @@
           "title": "3 ETFs That Hold ExxonMobil In Very Different Ways",
           "url": "https://finance.yahoo.com/markets/stocks/articles/3-etfs-hold-exxonmobil-very-181251274.html?.tsrc=rss",
           "score": -0.5187
-        },
-        {
-          "title": "ExxonMobil (XOM) Stock Could Trade At A Discount To Fair Value",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-xom-stock-could-trade-201937258.html?.tsrc=rss",
-          "score": 0.8779
         }
       ]
     },
     {
       "ticker": "HD",
+      "rank": 7,
+      "prob_up": 0.5018,
+      "sentiment_norm": 0.6559,
+      "final_score": 0.548,
+      "price": 328.13,
+      "change_pct": 0.22,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+          "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/?.tsrc=rss",
+          "score": 0.0772
+        },
+        {
+          "title": "Gix: Deliverz.AI Reports 9,000+ Robotic Deliveries at Sheba Medical Center, Wins The 2026 Supply Chainer Award",
+          "url": "https://finance.yahoo.com/healthcare/articles/gix-deliverz-ai-reports-9-125500254.html?.tsrc=rss",
+          "score": 0.802
+        },
+        {
+          "title": "Home Depot Is Down 5% in 2026 as the Fed Hikes Again. Its Own Debt Bill Is Shrinking",
+          "url": "https://www.tikr.com/blog/home-depot-is-down-5-in-2026-as-the-fed-hikes-again-its-own-debt-bill-is-shrinking?ref=yahoofinance&tlnk=yf-261217-q8fmv8v7&.tsrc=rss",
+          "score": -0.0772
+        }
+      ]
+    },
+    {
+      "ticker": "JNJ",
       "rank": 8,
-      "prob_up": 0.4936,
-      "sentiment_norm": 0.6543,
-      "final_score": 0.5418,
-      "price": 328.54,
-      "change_pct": -0.45,
+      "prob_up": 0.5247,
+      "sentiment_norm": 0.5921,
+      "final_score": 0.5449,
+      "price": 252.22,
+      "change_pct": -0.47,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Housing Turnover Slowdown Weighed on The Home Depot (HD)",
-          "url": "https://finance.yahoo.com/real-estate/articles/housing-turnover-slowdown-weighed-home-163346477.html?.tsrc=rss",
-          "score": 0.3818
+          "title": "Airfield, backed by J&J, starts up with $285M and a lung drug from China",
+          "url": "https://www.biopharmadive.com/news/airfield-bio-copd-drug-china-il33-tslp/886150/?.tsrc=rss",
+          "score": 0.4588
         },
         {
-          "title": "Can Home Depot's Digital Investments Enhance Customer Loyalty?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/home-depots-digital-investments-enhance-153300234.html?.tsrc=rss",
-          "score": 0.8442
+          "title": "He\u2019ll Retire to Mexico on Dividends. His $600,000 Portfolio Pays in Dollars, but His Bills Will Come in Pesos",
+          "url": "https://247wallst.com/personal-finance/2026/12/17/hell-retire-to-mexico-on-dividends-his-600000-portfolio-pays-in-dollars-but-his-bills-will-come-in-pesos/?.tsrc=rss",
+          "score": 0.1531
         },
         {
-          "title": "Cummins vs. Home Depot: Which Dividend Stock Pays You More in 10 Years?",
-          "url": "https://www.tikr.com/blog/cummins-vs-home-depot-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261215-8888wxp4&.tsrc=rss",
+          "title": "J&J-backed Airfield Bio launches with $285m to target COPD",
+          "url": "https://www.pharmaceutical-technology.com/news/jj-backed-airfield-bio-launches-with-285m-to-target-copd/?.tsrc=rss",
           "score": 0.0
         }
       ]
     },
     {
-      "ticker": "COST",
+      "ticker": "AVGO",
       "rank": 9,
-      "prob_up": 0.4773,
-      "sentiment_norm": 0.6607,
-      "final_score": 0.5323,
-      "price": 1013.51,
-      "change_pct": 0.24,
+      "prob_up": 0.5433,
+      "sentiment_norm": 0.5399,
+      "final_score": 0.5422,
+      "price": 384.67,
+      "change_pct": 5.21,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Costco (COST) Stock Looks Overvalued Following Its 101% Run",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/costco-cost-stock-looks-overvalued-191232170.html?.tsrc=rss",
-          "score": 0.5859
+          "title": "Could Nvidia be 'dead money' for a while?",
+          "url": "https://finance.yahoo.com/video/could-nvidia-be-dead-money-for-a-while-181234305.html?.tsrc=rss",
+          "score": 0.1027
         },
         {
-          "title": "Thirty-Minute Delivery Reaches 300 Cities as Retailers Head Into the Holiday Finish",
-          "url": "https://finance.yahoo.com/news/thirty-minute-delivery-reaches-300-183500405.html?.tsrc=rss",
-          "score": 0.7351
+          "title": "Broadcom Rises 6% as Wells Fargo Names It a Top Chip Stock for 2027. CEO Hock Tan Said Its Next Switch \u2018Will Likely Scale Even Faster\u2019",
+          "url": "https://247wallst.com/investing/2026/12/17/broadcom-rises-6-as-wells-fargo-names-it-a-top-chip-stock-for-2027-ceo-hock-tan-said-its-next-switch-will-likely-scale-even-faster/?.tsrc=rss",
+          "score": 0.7769
         },
         {
-          "title": "Will the Market Bottom by Christmas\u2014or Is Another Wave of Selling Ahead?",
-          "url": "https://www.marketbeat.com/articles/market-bottom-by-christmas-the-fed-oracle-and-cybersecurity-stocks-hold-the-clues/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "score": -0.128
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "rank": 10,
-      "prob_up": 0.4779,
-      "sentiment_norm": 0.6543,
-      "final_score": 0.5308,
-      "price": 326.57,
-      "change_pct": -0.22,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "This might be your last chance to buy a Vision Pro \u2014 one of Apple's biggest flops",
-          "url": "https://finance.yahoo.com/technology/article/this-might-be-your-last-chance-to-buy-a-vision-pro--one-of-apples-biggest-flops-194554208.html?.tsrc=rss",
-          "score": 0.6249
-        },
-        {
-          "title": "Micron Stock Jumps On $8.5 Billion Apple Supply Deal",
-          "url": "https://finance.yahoo.com/m/e68b2754-b72d-3a04-8eb8-e2749c93cf6b/micron-stock-jumps-on-%248.5.html?.tsrc=rss",
-          "score": 0.0
-        },
-        {
-          "title": "Tech Stocks Rebounded After Two Losing Sessions. Markets Gained.",
-          "url": "https://www.ibtimes.com/us-markets-tech-rebound-micron-apple-memory-deal-3810984?.tsrc=rss",
+          "title": "Broadcom Stocks Rise 5.57% as Custom AI Chip Leader Joins Chip Rally",
+          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-stocks-rise-5-57-175225749.html?.tsrc=rss",
           "score": 0.0
         }
       ]
     },
     {
       "ticker": "LLY",
-      "rank": 11,
-      "prob_up": 0.4904,
-      "sentiment_norm": 0.6151,
-      "final_score": 0.5278,
-      "price": 1331.11,
-      "change_pct": -1.14,
+      "rank": 10,
+      "prob_up": 0.4792,
+      "sentiment_norm": 0.6772,
+      "final_score": 0.5386,
+      "price": 1325.19,
+      "change_pct": -0.36,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Eli Lilly's Latest Clinical Win Is Surprisingly Good News for Pfizer",
-          "url": "https://www.fool.com/investing/2026/12/16/eli-lilly-s-latest-clinical-win-is-surprisingly-good-news-for-pfizer/?.tsrc=rss",
-          "score": 0.5859
+          "title": "Lilly\u2019s Foundayo secures EC approval in weight management, T2D",
+          "url": "https://www.pharmaceutical-technology.com/news/lilly-foundayo-ec-approval-weight-management-t2d/?.tsrc=rss",
+          "score": 0.7184
         },
         {
-          "title": "Eli Lilly Stocks Fall 1.5% Despite EU Approval of Foundayo Weight-Loss Pill",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stocks-fall-1-181931169.html?.tsrc=rss",
-          "score": -0.2856
+          "title": "Edison Scientific Announces Collaboration with Lilly to Accelerate Discovery and Development of New Medicines",
+          "url": "https://finance.yahoo.com/technology/ai/articles/edison-scientific-announces-collaboration-lilly-155000129.html?.tsrc=rss",
+          "score": 0.0
         },
         {
-          "title": "Morgan Stanley Raises Its Eli Lilly Target to $1,795. Is It Still Too Low?",
-          "url": "https://www.tikr.com/blog/morgan-stanley-raises-its-eli-lilly-target-to-1795-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261216-85jf3r9r&.tsrc=rss",
-          "score": -0.5574
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "rank": 12,
-      "prob_up": 0.4271,
-      "sentiment_norm": 0.7391,
-      "final_score": 0.5207,
-      "price": 250.29,
-      "change_pct": 0.11,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "STMicroelectronics Soars 10% on Second Multibillion-Dollar Amazon Laser Deal: \u201cThe Only Semiconductor Player Globally\u201d",
-          "url": "https://www.tikr.com/blog/stmicroelectronics-soars-10-on-second-multibillion-dollar-amazon-laser-deal-the-only-semiconductor-player-globally?ref=yahoofinance&tlnk=yf-261216-pcxp93v9&.tsrc=rss",
-          "score": 0.5574
-        },
-        {
-          "title": "Amazon Stocks Fall 1.31% as AWS Locks In AI Laser Supply With STMicroelectronics Warrants",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-fall-1-31-193748921.html?.tsrc=rss",
-          "score": 0.749
-        },
-        {
-          "title": "What Does Amazon.com (AMZN) Gain From Its Laser AI Chip Deal?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/does-amazon-com-amzn-gain-191219003.html?.tsrc=rss",
+          "title": "PeptiDream Announces Expansion of PDPS\u00ae Technology Transfer Partnership with Lilly",
+          "url": "https://finance.yahoo.com/healthcare/articles/peptidream-announces-expansion-pdps-technology-133000067.html?.tsrc=rss",
           "score": 0.8271
         }
       ]
     },
     {
-      "ticker": "V",
-      "rank": 13,
-      "prob_up": 0.462,
-      "sentiment_norm": 0.6129,
-      "final_score": 0.5073,
-      "price": 418.96,
-      "change_pct": 0.47,
+      "ticker": "AMZN",
+      "rank": 11,
+      "prob_up": 0.4229,
+      "sentiment_norm": 0.7888,
+      "final_score": 0.5327,
+      "price": 259.48,
+      "change_pct": 3.54,
       "sparkline": [],
       "headlines": [
+        {
+          "title": "NYC's Amazon bill could do more harm than good, fmr. Instacart president explains",
+          "url": "https://finance.yahoo.com/video/nycs-amazon-bill-could-do-more-harm-than-good-fmr-instacart-president-explains-175244747.html?.tsrc=rss",
+          "score": 0.0183
+        },
+        {
+          "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+          "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/?.tsrc=rss",
+          "score": 0.0772
+        },
+        {
+          "title": "Amazon Is Building Its Own AI Models. Is It Too Late for the Tech Giant to Catch Up?",
+          "url": "https://www.fool.com/investing/2026/12/17/amazon-is-building-its-own-ai-models-is-it-too-late-for-the-tech-giant-to-catch-up/?.tsrc=rss",
+          "score": 0.6908
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "rank": 12,
+      "prob_up": 0.4384,
+      "sentiment_norm": 0.7295,
+      "final_score": 0.5257,
+      "price": 441.39,
+      "change_pct": 4.1,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs",
+          "url": "https://www.tikr.com/blog/forget-oracle-iren-has-more-to-lose-if-microsoft-keeps-handing-back-gpus?ref=yahoofinance&tlnk=yf-261217-6ccpp6qf&.tsrc=rss",
+          "score": -0.5965
+        },
+        {
+          "title": "Identity Intelligence Powered by Senzing Now Available in Microsoft 365 Copilot",
+          "url": "https://finance.yahoo.com/technology/ai/articles/identity-intelligence-powered-senzing-now-175000295.html?.tsrc=rss",
+          "score": 0.7351
+        },
+        {
+          "title": "Natural Language Understanding Market Forecast to Grow from $23.8 Billion (2024) to $72.7 Billion by 2030, Profiling OpenAI, Google, Microsoft & 45 Other Key Players",
+          "url": "https://finance.yahoo.com/technology/ai/articles/natural-language-understanding-market-forecast-173900972.html?.tsrc=rss",
+          "score": 0.6908
+        }
+      ]
+    },
+    {
+      "ticker": "AAPL",
+      "rank": 13,
+      "prob_up": 0.4808,
+      "sentiment_norm": 0.6115,
+      "final_score": 0.52,
+      "price": 329.85,
+      "change_pct": 0.82,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Bought a \u201cGrowth\u201d ETF for Retirement? 37 Cents of Every Dollar Rides on Just 3 Stocks",
+          "url": "https://247wallst.com/investing/2026/12/17/bought-a-growth-etf-for-retirement-37-cents-of-every-dollar-rides-on-just-3-stocks/?.tsrc=rss",
+          "score": 0.1818
+        },
+        {
+          "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+          "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/?.tsrc=rss",
+          "score": 0.0772
+        },
+        {
+          "title": "SK hynix Stocks Climb 4.08% as Apple-Micron Deal Spotlights Tight Memory Supply",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stocks-climb-4-155740933.html?.tsrc=rss",
+          "score": 0.0
+        }
+      ]
+    },
+    {
+      "ticker": "WMT",
+      "rank": 14,
+      "prob_up": 0.4706,
+      "sentiment_norm": 0.6048,
+      "final_score": 0.5109,
+      "price": 119.44,
+      "change_pct": 0.12,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Walmart Closes Measurement Loop",
+          "url": "https://www.mediapost.com/publications/article/420173/walmart-closes-measurement-loop.html?.tsrc=rss",
+          "score": 0.0
+        },
+        {
+          "title": "Walmart weds creator network, Connect to turn social content into ads",
+          "url": "https://www.marketingdive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886143/?.tsrc=rss",
+          "score": 0.1779
+        },
+        {
+          "title": "$1,000 Invested in Walmart at Its IPO Is Worth This Much Today",
+          "url": "https://www.fool.com/investing/2026/12/17/1000-invested-in-walmart-at-its-ipo-is-worth-this-much-today/?.tsrc=rss",
+          "score": 0.6486
+        }
+      ]
+    },
+    {
+      "ticker": "V",
+      "rank": 15,
+      "prob_up": 0.4593,
+      "sentiment_norm": 0.6292,
+      "final_score": 0.5103,
+      "price": 422.55,
+      "change_pct": 0.86,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Visa vs. Mastercard: Which Payment Stock Looks Better Going Into 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/visa-vs-mastercard-payment-stock-161500958.html?.tsrc=rss",
+          "score": 0.7096
+        },
         {
           "title": "A Billion Reasons to Tap: Visa Tap to Phone Surpasses 1 Billion Transactions Globally",
           "url": "https://finance.yahoo.com/small-business/articles/billion-reasons-tap-visa-tap-130000319.html?.tsrc=rss",
@@ -345,76 +404,71 @@
           "title": "Keyfactor Unveils \"The Road to Cryptographic Resilience\" Docuseries, to Guide the Market from Awareness to Action",
           "url": "https://finance.yahoo.com/technology/ai/articles/keyfactor-unveils-road-cryptographic-resilience-140000776.html?.tsrc=rss",
           "score": 0.7414
-        },
-        {
-          "title": "Forget Visa and Mastercard: These 3 Overlooked Payments Stocks Also Pay Dividends",
-          "url": "https://247wallst.com/investing/2026/12/16/forget-visa-and-mastercard-these-3-overlooked-payments-stocks-also-pay-dividends/?.tsrc=rss",
-          "score": -0.6124
         }
       ]
     },
     {
-      "ticker": "WMT",
-      "rank": 14,
-      "prob_up": 0.4706,
-      "sentiment_norm": 0.5847,
-      "final_score": 0.5049,
-      "price": 119.43,
-      "change_pct": -0.85,
+      "ticker": "BRK-B",
+      "rank": 16,
+      "prob_up": 0.4299,
+      "sentiment_norm": 0.6481,
+      "final_score": 0.4953,
+      "price": 564.09,
+      "change_pct": 1.38,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread",
-          "url": "https://finance.yahoo.com/markets/article/flower-foods-recalls-36-bread-brands-affecting-walmarts-private-label-daves-killer-bread-160723670.html?.tsrc=rss",
-          "score": -0.4767
+          "title": "Warren Buffett's Berkshire Once Owned AbbVie, Bristol Myers Squibb, and UnitedHealth. Here's the One Most Worth Buying Today.",
+          "url": "https://www.fool.com/investing/2026/12/17/warren-buffett-s-berkshire-once-owned-abbvie-bristol-myers-squibb-and-unitedhealth-here-s-the-one-most-worth-buying-today/?.tsrc=rss",
+          "score": 0.796
         },
         {
-          "title": "Walmart completes over 25 rapid store remodels",
-          "url": "https://www.retaildive.com/news/walmart-completes-twenty-five-rapid-store-remodels-2026/886026/?.tsrc=rss",
+          "title": "Berkshire Hathaway Stock Gained 26% While the S&P 500 Lost Nearly Half Its Value From 2000 to 2002. Can It Hold Up Like That Again?",
+          "url": "https://www.fool.com/investing/2026/12/17/berkshire-hathaway-stock-gained-26-while-the-sp-500-lost-nearly-half-its-value-from-2000-to-2002-can-it-hold-up-like-that-again/?.tsrc=rss",
+          "score": 0.765
+        },
+        {
+          "title": "Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A \u2018Dumb Idea\u2019 \u2014 And The BYD Bet He Never Mentioned",
+          "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-recalls-berkshire-legend-charlie-munger-calling-tesla-dumb-idea-and-the-byd-bet-he-never-mentioned/cNdca1vRacC?.tsrc=rss",
           "score": 0.0
-        },
-        {
-          "title": "Burger King Becomes First Burger QSR to Join Walmart\u2019s Restaurant Delivery Offering",
-          "url": "https://www.qsrmagazine.com/story/burger-king-becomes-first-burger-qsr-to-join-walmarts-restaurant-delivery-offering/?.tsrc=rss",
-          "score": 0.1531
         }
       ]
     },
     {
-      "ticker": "META",
-      "rank": 15,
-      "prob_up": 0.4474,
-      "sentiment_norm": 0.6277,
-      "final_score": 0.5015,
-      "price": 677.91,
-      "change_pct": 3.31,
+      "ticker": "COST",
+      "rank": 17,
+      "prob_up": 0.4348,
+      "sentiment_norm": 0.6282,
+      "final_score": 0.4928,
+      "price": 1017.08,
+      "change_pct": 0.68,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Musk: AI Builders With No Investment-Grade Rating or Other Income Have \u201cLittle Hope.\u201d Alphabet\u2019s Cash Flow Is a Moat",
-          "url": "https://www.tikr.com/blog/musk-ai-builders-with-no-investment-grade-rating-or-other-income-have-little-hope-alphabets-cash-flow-is-a-moat?ref=yahoofinance&tlnk=yf-261216-9f5336p4&.tsrc=rss",
-          "score": -0.34
+          "title": "Costco has a quiet plan that helps members",
+          "url": "https://www.thestreet.com/retail/costco-has-a-bold-strategy-to-force-vendors-to-lower-prices?.tsrc=rss",
+          "score": 0.6808
         },
         {
-          "title": "Meta Stocks Rise 1.84% as Muse AI Agent Reaches India's 500 Million WhatsApp Users",
-          "url": "https://finance.yahoo.com/technology/ai/articles/meta-stocks-rise-1-84-184046702.html?.tsrc=rss",
-          "score": 0.0516
+          "title": "Costco added nearly 80M trips over the past year",
+          "url": "https://www.grocerydive.com/news/costco-adding-grocery-trips-2026/886124/?.tsrc=rss",
+          "score": 0.1027
         },
         {
-          "title": "Meta Platforms Rises 6% in a Month: Should You Buy or Hold the Stock?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-rises-6-month-164700096.html?.tsrc=rss",
-          "score": 0.1779
+          "title": "Missed Out On Costain Group (LSE:COST)'s Run? Here's The Bet Holders Made",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/missed-costain-group-lse-cost-151329057.html?.tsrc=rss",
+          "score": -0.2023
         }
       ]
     },
     {
       "ticker": "PG",
-      "rank": 16,
-      "prob_up": 0.4249,
-      "sentiment_norm": 0.6788,
-      "final_score": 0.5011,
-      "price": 172.78,
-      "change_pct": 0.16,
+      "rank": 18,
+      "prob_up": 0.401,
+      "sentiment_norm": 0.6079,
+      "final_score": 0.463,
+      "price": 171.73,
+      "change_pct": -0.4,
       "sparkline": [],
       "headlines": [
         {
@@ -435,110 +489,56 @@
       ]
     },
     {
-      "ticker": "BRK-B",
-      "rank": 17,
-      "prob_up": 0.4162,
-      "sentiment_norm": 0.678,
-      "final_score": 0.4947,
-      "price": 558.17,
-      "change_pct": 0.75,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "Berkshire Hathaway (BRK.A) Collected A $212 Million Dividend From A Core Holding",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-collected-212-191056478.html?.tsrc=rss",
-          "score": 0.2023
-        },
-        {
-          "title": "Warren Buffett leaves $3M to his assistant and grants CNBC anchor access to $20M emergency trust \u2014 but she declines",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-leaves-3m-assistant-171500179.html?.tsrc=rss",
-          "score": 0.431
-        },
-        {
-          "title": "Berkshire Hathaway Stock Hit Record Highs During the AI Sell-Off. Is It a Buy for 2027?",
-          "url": "https://www.fool.com/investing/2026/12/16/berkshire-hathaway-stock-hit-record-highs-during-the-ai-selloff-is-it-a-buy-for-2027/?.tsrc=rss",
-          "score": 0.0
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "rank": 18,
-      "prob_up": 0.4744,
-      "sentiment_norm": 0.5335,
-      "final_score": 0.4921,
-      "price": 422.29,
-      "change_pct": 0.39,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "Cybersecurity experts say don't panic about recent AI announcements",
-          "url": "https://finance.yahoo.com/technology/article/cybersecurity-experts-say-dont-panic-about-recent-ai-announcements-185251349.html?.tsrc=rss",
-          "score": 0.6602
-        },
-        {
-          "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
-          "url": "https://247wallst.com/investing/2026/12/16/microsoft-was-the-one-stock-retirees-never-worried-about-it-just-fell-23-in-six-weeks/?.tsrc=rss",
-          "score": -0.0547
-        },
-        {
-          "title": "Energy watchdog Ofgem targeted by cyber attack",
-          "url": "https://uk.finance.yahoo.com/news/energy-watchdog-ofgem-targeted-cyber-201540161.html?.tsrc=rss",
-          "score": -0.7579
-        }
-      ]
-    },
-    {
-      "ticker": "AVGO",
+      "ticker": "META",
       "rank": 19,
-      "prob_up": 0.4529,
-      "sentiment_norm": 0.5671,
-      "final_score": 0.4871,
-      "price": 360.68,
-      "change_pct": 3.41,
+      "prob_up": 0.421,
+      "sentiment_norm": 0.508,
+      "final_score": 0.4471,
+      "price": 708.4,
+      "change_pct": 4.23,
       "sparkline": [],
       "headlines": [
         {
-          "title": "\u2018The Robust Growth Continues in Q1 2027,\u2019 Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
-          "url": "https://247wallst.com/investing/2026/12/16/the-robust-growth-continues-in-q1-2027-says-broadcom-ceo-hock-tan-the-stock-just-rose-4-extending-a-17-one-week-rally/?.tsrc=rss",
-          "score": -0.5994
+          "title": "Meta Platforms Stocks Gain 3.4% as AI Spending Fears Ease",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-stocks-gain-3-175536661.html?.tsrc=rss",
+          "score": 0.7845
         },
         {
-          "title": "The \u201cSafe\u201d VYM Dividend Fund Retirees Love Has 6% of Its Money in One Chip Stock That\u2019s Already Fallen 27%",
-          "url": "https://247wallst.com/investing/2026/12/16/the-safe-vym-dividend-fund-retirees-love-has-6-of-its-money-in-one-chip-stock-thats-already-fallen-27/?.tsrc=rss",
-          "score": 0.8316
+          "title": "Is Meta's $875 Billion Off-Balance-Sheet Bill Alarming?",
+          "url": "https://www.trefis.com/stock/meta/articles/635989/is-meta-s-875-billion-off-balance-sheet-bill-alarming/2026-12-17?.tsrc=rss",
+          "score": -0.25
         },
         {
-          "title": "S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1%",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-faces-shocking-reality-195243100.html?.tsrc=rss",
-          "score": -0.4767
+          "title": "UK Orders WhatsApp to Let Rival AI Agents In. That\u2019s a Dent in Meta\u2019s Muse Strategy",
+          "url": "https://www.tikr.com/blog/uk-orders-whatsapp-to-let-rival-ai-agents-in-thats-a-dent-in-metas-muse-strategy?ref=yahoofinance&tlnk=yf-261217-r25wv2g4&.tsrc=rss",
+          "score": 0.0129
         }
       ]
     },
     {
       "ticker": "TSLA",
       "rank": 20,
-      "prob_up": 0.2201,
-      "sentiment_norm": 0.6926,
-      "final_score": 0.3619,
-      "price": 363.56,
-      "change_pct": -0.37,
+      "prob_up": 0.3428,
+      "sentiment_norm": 0.6882,
+      "final_score": 0.4464,
+      "price": 377.14,
+      "change_pct": 3.2,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Off-Grid Power System Market Forecast to Grow from $8.06 Billion (2026) to $12.13 Billion by 2032, Profiling Schneider Electric, Tesla, SMA Solar & 21 Other Key Players",
-          "url": "https://finance.yahoo.com/energy/articles/off-grid-power-system-market-203800708.html?.tsrc=rss",
-          "score": -0.1531
+          "title": "Tesla faces Robotaxi setback with crash in Round Rock, Texas",
+          "url": "https://finance.yahoo.com/markets/stocks/article/tesla-faces-robotaxi-setback-with-crash-in-round-rock-texas-151419262.html?.tsrc=rss",
+          "score": -0.4019
         },
         {
-          "title": "Tesla Is Down 19% This Year Even as Its Chair Kept Every Share From Her Final Option Exercise. What Will It Take to Get TSLA Stock Back to $475?",
-          "url": "https://247wallst.com/investing/2026/12/16/tesla-is-down-19-this-year-even-as-its-chair-kept-every-share-from-her-final-option-exercise-what-will-it-take-to-get-tsla-stock-back-to-475/?.tsrc=rss",
-          "score": 0.3939
+          "title": "Cathie Wood\u2019s ARK Sees $46 Trillion in SpaceX Profit by 2036. What It Means for Tesla Shareholders",
+          "url": "https://247wallst.com/investing/2026/12/17/cathie-woods-ark-sees-46-trillion-in-spacex-profit-by-2036-what-it-means-for-tesla-shareholders/?.tsrc=rss",
+          "score": 0.6249
         },
         {
-          "title": "Musk: EVs Win on Efficiency \u201cEven if the Whole Grid Is Powered by Hydrocarbons.\u201d Bad News for Exxon and Chevron",
-          "url": "https://www.tikr.com/blog/musk-evs-win-on-efficiency-even-if-the-whole-grid-is-powered-by-hydrocarbons-bad-news-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261216-fhp4f65m&.tsrc=rss",
-          "score": 0.4215
+          "title": "A 65-Year-Old Who Bought 1,000 Tesla Shares at $311 Just Watched a Tech Rally Push It Up 4%. Here\u2019s How Much His Gain Has Grown",
+          "url": "https://247wallst.com/investing/2026/12/17/a-65-year-old-who-bought-1000-tesla-shares-at-311-just-watched-a-tech-rally-push-it-up-4-heres-how-much-his-gain-has-grown/?.tsrc=rss",
+          "score": 0.6249
         }
       ]
     }
