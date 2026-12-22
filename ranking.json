@@ -1,17 +1,22 @@
 {
-  "last_updated": "2026-12-22T19:03:55Z",
+  "last_updated": "2026-12-22T19:53:37Z",
   "market_status": "open",
   "rankings": [
     {
       "ticker": "JPM",
       "rank": 1,
       "prob_up": 0.7492,
-      "sentiment_norm": 0.8054,
-      "final_score": 0.7661,
-      "price": 306.79,
-      "change_pct": 0.17,
+      "sentiment_norm": 0.855,
+      "final_score": 0.781,
+      "price": 307.33,
+      "change_pct": 0.34,
       "sparkline": [],
       "headlines": [
+        {
+          "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html?.tsrc=rss",
+          "score": 0.6956
+        },
         {
           "title": "JPMorgan Announces Estimated Cash Distributions for the JPMorgan ETFs",
           "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-announces-estimated-cash-distributions-175200224.html?.tsrc=rss",
@@ -21,22 +26,17 @@
           "title": "JPMorgan Asset Management (Canada) Inc. Exchange Traded Funds 2026 Estimated Annual Reinvested Capital Gain Distributions",
           "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-asset-management-canada-inc-175200433.html?.tsrc=rss",
           "score": 0.9217
-        },
-        {
-          "title": "JPMorgan Just Revealed Its Top Stock Picks for 2027. Here Are My 3 Favorites",
-          "url": "https://www.fool.com/investing/2026/12/22/jpmorgan-just-revealed-its-top-stock-picks-for-2027-here-are-my-3-favorites/?.tsrc=rss",
-          "score": 0.8442
         }
       ]
     },
     {
       "ticker": "UNH",
       "rank": 2,
-      "prob_up": 0.7924,
+      "prob_up": 0.7882,
       "sentiment_norm": 0.6201,
-      "final_score": 0.7407,
-      "price": 344.92,
-      "change_pct": -0.89,
+      "final_score": 0.7378,
+      "price": 345.26,
+      "change_pct": -0.79,
       "sparkline": [],
       "headlines": [
         {
@@ -60,26 +60,26 @@
       "ticker": "GOOGL",
       "rank": 3,
       "prob_up": 0.7858,
-      "sentiment_norm": 0.5481,
-      "final_score": 0.7145,
-      "price": 289.82,
-      "change_pct": -0.73,
+      "sentiment_norm": 0.5207,
+      "final_score": 0.7062,
+      "price": 289.27,
+      "change_pct": -0.92,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Could AI spending peak earlier than investors expect by 2028?",
-          "url": "https://finance.yahoo.com/video/could-ai-spending-peak-earlier-than-investors-expect-by-2028-181627965.html?.tsrc=rss",
+          "title": "Infinity Unveils Ignition, the First Universal Model Compiler, Bringing Any AI Model to Any AI Chip from Day Zero",
+          "url": "https://finance.yahoo.com/technology/ai/articles/infinity-unveils-ignition-first-universal-191200964.html?.tsrc=rss",
           "score": 0.0
         },
         {
-          "title": "In 2026, Elon Musk Made More Than Anyone In The World",
-          "url": "https://247wallst.com/investing/2026/12/22/in-2026-elon-musk-made-more-than-anyone-in-the-world/?.tsrc=rss",
-          "score": -0.128
+          "title": "JPMorgan Cuts S&P 500 Target, but Says These 2 Stocks Are Top Picks for 2027",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-cuts-p-500-target-190446557.html?.tsrc=rss",
+          "score": 0.6956
         },
         {
-          "title": "BofA Trails Rivals With $82 New York Times Target",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bofa-trails-rivals-82-york-180418036.html?.tsrc=rss",
-          "score": 0.3818
+          "title": "Should Google's $200 Billion AI Bill Make You Sell?",
+          "url": "https://www.trefis.com/stock/googl/articles/637548/should-google-s-200-billion-ai-bill-make-you-sell/2026-12-22?.tsrc=rss",
+          "score": -0.4404
         }
       ]
     },
@@ -87,26 +87,26 @@
       "ticker": "NVDA",
       "rank": 4,
       "prob_up": 0.7741,
-      "sentiment_norm": 0.4067,
-      "final_score": 0.6639,
-      "price": 135.46,
-      "change_pct": -4.73,
+      "sentiment_norm": 0.5423,
+      "final_score": 0.7045,
+      "price": 135.25,
+      "change_pct": -4.88,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight",
-          "url": "https://finance.yahoo.com/markets/stocks/article/mohamed-el-erian-has-a-warning-for-jensen-huang-as-the-nvidia-ceo-returns-to-the-spotlight-182704642.html?.tsrc=rss",
-          "score": 0.0772
+          "title": "2026 laid bare the race between the US and China for AI dominance",
+          "url": "https://finance.yahoo.com/markets/article/2026-laid-bare-the-race-between-the-us-and-china-for-ai-dominance-193731617.html?.tsrc=rss",
+          "score": 0.2023
         },
         {
-          "title": "An Activist Investor Just Took a Big Stake in Flowers Foods. Is the Stock Finally a Buy?",
-          "url": "https://www.fool.com/investing/2026/12/22/an-activist-investor-just-took-a-big-stake-in-flowers-foods-is-the-stock-finally-a-buy/?.tsrc=rss",
-          "score": 0.1779
+          "title": "Why ASML Holding Stock Slumped Today",
+          "url": "https://www.fool.com/investing/2026/12/22/why-asml-holding-stock-slumped-today/?.tsrc=rss",
+          "score": -0.4767
         },
         {
-          "title": "Update: Equities Fall Intraday as Nvidia, Other Chip Makers Drive Tech Sell-Off",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-nvidia-other-184247992.html?.tsrc=rss",
-          "score": 0.0
+          "title": "Nvidia Rival Cerebras Faces a $26 Billion Question",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-rival-cerebras-faces-26-192551486.html?.tsrc=rss",
+          "score": 0.4215
         }
       ]
     },
@@ -116,8 +116,8 @@
       "prob_up": 0.5545,
       "sentiment_norm": 0.8715,
       "final_score": 0.6496,
-      "price": 437.71,
-      "change_pct": 0.91,
+      "price": 437.31,
+      "change_pct": 0.82,
       "sparkline": [],
       "headlines": [
         {
@@ -141,10 +141,10 @@
       "ticker": "COST",
       "rank": 6,
       "prob_up": 0.5505,
-      "sentiment_norm": 0.732,
-      "final_score": 0.605,
-      "price": 1042.93,
-      "change_pct": 0.9,
+      "sentiment_norm": 0.6673,
+      "final_score": 0.5855,
+      "price": 1044.36,
+      "change_pct": 1.03,
       "sparkline": [],
       "headlines": [
         {
@@ -158,20 +158,20 @@
           "score": 0.5859
         },
         {
-          "title": "AMZN, COST, WMT, TGT In Focus: US Holiday Sales Clock Strongest Year Since 2022, Mastercard Data Shows",
-          "url": "https://stocktwits.com/news-articles/markets/equity/amzn-cost-wmt-tgt-in-focus-us-holiday-sales-clock-strongest-year-since-2022-mastercard-data-shows/cNdhVWsRaII?.tsrc=rss",
-          "score": 0.4215
+          "title": "Costco's $489M tariff refund triggers sweeping price cuts",
+          "url": "https://finance.yahoo.com/video/costcos-489m-tariff-refund-triggers-191703809.html?.tsrc=rss",
+          "score": 0.1779
         }
       ]
     },
     {
       "ticker": "AVGO",
       "rank": 7,
-      "prob_up": 0.5655,
-      "sentiment_norm": 0.5835,
-      "final_score": 0.5709,
-      "price": 387.7,
-      "change_pct": -2.54,
+      "prob_up": 0.5688,
+      "sentiment_norm": 0.579,
+      "final_score": 0.5719,
+      "price": 388.22,
+      "change_pct": -2.41,
       "sparkline": [],
       "headlines": [
         {
@@ -194,11 +194,11 @@
     {
       "ticker": "WMT",
       "rank": 8,
-      "prob_up": 0.4789,
+      "prob_up": 0.4772,
       "sentiment_norm": 0.7814,
-      "final_score": 0.5697,
-      "price": 122.32,
-      "change_pct": 0.47,
+      "final_score": 0.5685,
+      "price": 122.42,
+      "change_pct": 0.55,
       "sparkline": [],
       "headlines": [
         {
@@ -219,40 +219,13 @@
       ]
     },
     {
-      "ticker": "LLY",
-      "rank": 9,
-      "prob_up": 0.4792,
-      "sentiment_norm": 0.5888,
-      "final_score": 0.5121,
-      "price": 1325.13,
-      "change_pct": 0.62,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "Truist Sees 30% Upside in Eli Lilly, and the Reason Has Nothing to Do With Next Year",
-          "url": "https://www.tikr.com/blog/truist-sees-30-upside-in-eli-lilly-and-the-reason-has-nothing-to-do-with-next-year?ref=yahoofinance&tlnk=yf-261222-68v3297c&.tsrc=rss",
-          "score": 0.0
-        },
-        {
-          "title": "Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy?",
-          "url": "https://247wallst.com/investing/2026/12/21/novo-nordisk-stock-at-11-times-earnings-vs-eli-lilly-at-43-which-is-the-better-buy/?.tsrc=rss",
-          "score": -0.6322
-        },
-        {
-          "title": "Eli Lilly (LLY) Won the Vote Overwhelmingly. Why Did It Still Lose?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-won-vote-171601950.html?.tsrc=rss",
-          "score": 0.2168
-        }
-      ]
-    },
-    {
       "ticker": "HD",
-      "rank": 10,
-      "prob_up": 0.4596,
+      "rank": 9,
+      "prob_up": 0.4936,
       "sentiment_norm": 0.6245,
-      "final_score": 0.5091,
-      "price": 329.8,
-      "change_pct": 0.68,
+      "final_score": 0.5329,
+      "price": 329.57,
+      "change_pct": 0.61,
       "sparkline": [],
       "headlines": [
         {
@@ -273,13 +246,40 @@
       ]
     },
     {
+      "ticker": "LLY",
+      "rank": 10,
+      "prob_up": 0.4792,
+      "sentiment_norm": 0.5888,
+      "final_score": 0.5121,
+      "price": 1319.45,
+      "change_pct": 0.19,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Truist Sees 30% Upside in Eli Lilly, and the Reason Has Nothing to Do With Next Year",
+          "url": "https://www.tikr.com/blog/truist-sees-30-upside-in-eli-lilly-and-the-reason-has-nothing-to-do-with-next-year?ref=yahoofinance&tlnk=yf-261222-68v3297c&.tsrc=rss",
+          "score": 0.0
+        },
+        {
+          "title": "Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is the Better Buy?",
+          "url": "https://247wallst.com/investing/2026/12/21/novo-nordisk-stock-at-11-times-earnings-vs-eli-lilly-at-43-which-is-the-better-buy/?.tsrc=rss",
+          "score": -0.6322
+        },
+        {
+          "title": "Eli Lilly (LLY) Won the Vote Overwhelmingly. Why Did It Still Lose?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-won-vote-171601950.html?.tsrc=rss",
+          "score": 0.2168
+        }
+      ]
+    },
+    {
       "ticker": "PG",
       "rank": 11,
       "prob_up": 0.4249,
       "sentiment_norm": 0.6927,
       "final_score": 0.5052,
-      "price": 174.38,
-      "change_pct": 0.76,
+      "price": 174.2,
+      "change_pct": 0.66,
       "sparkline": [],
       "headlines": [
         {
@@ -305,8 +305,8 @@
       "prob_up": 0.4249,
       "sentiment_norm": 0.692,
       "final_score": 0.505,
-      "price": 583.11,
-      "change_pct": 0.83,
+      "price": 582.37,
+      "change_pct": 0.7,
       "sparkline": [],
       "headlines": [
         {
@@ -356,13 +356,18 @@
     {
       "ticker": "JNJ",
       "rank": 14,
-      "prob_up": 0.4888,
-      "sentiment_norm": 0.4707,
-      "final_score": 0.4833,
-      "price": 254.72,
-      "change_pct": 0.05,
+      "prob_up": 0.4963,
+      "sentiment_norm": 0.4457,
+      "final_score": 0.4811,
+      "price": 254.56,
+      "change_pct": -0.01,
       "sparkline": [],
       "headlines": [
+        {
+          "title": "Sector Update: Healthcare Stocks Higher Tuesday Afternoon",
+          "url": "https://finance.yahoo.com/healthcare/articles/sector-healthcare-stocks-higher-tuesday-185825106.html?.tsrc=rss",
+          "score": 0.25
+        },
         {
           "title": "Texas Appeals Court Sides With Johnson & Johnson, Kenvue Inc. in Tylenol-Autism Case",
           "url": "https://finance.yahoo.com/healthcare/articles/texas-appeals-court-sides-johnson-154754296.html?.tsrc=rss",
@@ -372,22 +377,17 @@
           "title": "Tuesday\u2019s Biggest Dividend Stock Calls from Wall Street: Accenture, Johnson & Johnson, Verizon and More",
           "url": "https://247wallst.com/investing/2026/12/22/tuesdays-biggest-dividend-stock-calls-from-wall-street-accenture-johnson-johnson-verizon-and-more/?.tsrc=rss",
           "score": -0.4019
-        },
-        {
-          "title": "When Santa Skips Wall Street, What History Says About the January That Follows",
-          "url": "https://247wallst.com/investing/2026/12/22/when-santa-skips-wall-street-what-history-says-about-the-january-that-follows/?.tsrc=rss",
-          "score": -0.4404
         }
       ]
     },
     {
       "ticker": "XOM",
       "rank": 15,
-      "prob_up": 0.4319,
+      "prob_up": 0.4322,
       "sentiment_norm": 0.5897,
-      "final_score": 0.4792,
-      "price": 158.65,
-      "change_pct": 1.37,
+      "final_score": 0.4795,
+      "price": 158.83,
+      "change_pct": 1.49,
       "sparkline": [],
       "headlines": [
         {
@@ -413,8 +413,8 @@
       "prob_up": 0.4593,
       "sentiment_norm": 0.5167,
       "final_score": 0.4765,
-      "price": 458.14,
-      "change_pct": -0.66,
+      "price": 457.13,
+      "change_pct": -0.88,
       "sparkline": [],
       "headlines": [
         {
@@ -438,10 +438,10 @@
       "ticker": "AAPL",
       "rank": 17,
       "prob_up": 0.4674,
-      "sentiment_norm": 0.4507,
-      "final_score": 0.4624,
-      "price": 341.86,
-      "change_pct": -0.21,
+      "sentiment_norm": 0.4307,
+      "final_score": 0.4564,
+      "price": 341.61,
+      "change_pct": -0.28,
       "sparkline": [],
       "headlines": [
         {
@@ -465,12 +465,17 @@
       "ticker": "TSLA",
       "rank": 18,
       "prob_up": 0.3777,
-      "sentiment_norm": 0.5908,
-      "final_score": 0.4416,
-      "price": 392.04,
-      "change_pct": -0.31,
+      "sentiment_norm": 0.6142,
+      "final_score": 0.4487,
+      "price": 391.92,
+      "change_pct": -0.34,
       "sparkline": [],
       "headlines": [
+        {
+          "title": "Morgan Stanley\u2019s 2027 Outlook: What\u2019s Next for SpaceX and Tesla?",
+          "url": "https://finance.yahoo.com/technology/articles/morgan-stanley-2027-outlook-next-193244986.html?.tsrc=rss",
+          "score": 0.34
+        },
         {
           "title": "Morgan Stanley Sees a 2027 Twist for SpaceX and Tesla Stocks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-2027-twist-171050744.html?.tsrc=rss",
@@ -480,11 +485,6 @@
           "title": "Robotaxi Market Forecast to Grow from $0.7 Billion (2025) to $40 Billion by 2030, Profiling Tesla, Waymo, Baidu & 2 Other Key Players",
           "url": "https://finance.yahoo.com/technology/articles/robotaxi-market-forecast-grow-0-162200860.html?.tsrc=rss",
           "score": 0.0
-        },
-        {
-          "title": "3 EV Stocks for 2027 as Competition Puts Profit Growth to a Fresh Test",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-ev-stocks-2027-competition-153000675.html?.tsrc=rss",
-          "score": 0.9337
         }
       ]
     },
@@ -492,10 +492,10 @@
       "ticker": "AMZN",
       "rank": 19,
       "prob_up": 0.3437,
-      "sentiment_norm": 0.6576,
-      "final_score": 0.4379,
-      "price": 271.99,
-      "change_pct": 0.78,
+      "sentiment_norm": 0.686,
+      "final_score": 0.4464,
+      "price": 272.08,
+      "change_pct": 0.81,
       "sparkline": [],
       "headlines": [
         {
@@ -504,14 +504,14 @@
           "score": 0.0
         },
         {
-          "title": "Cathie Wood Sells $8.5 Million in Tech Stocks, Buys Archer",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-8-5-180242365.html?.tsrc=rss",
-          "score": -0.4215
+          "title": "Amazon Is 1 of the Best Large-Cap Growth Stocks to Buy in December and Hold for 20 Years",
+          "url": "https://www.fool.com/investing/2026/12/22/amazon-is-1-of-the-best-large-cap-growth-stocks-to-buy-in-december-and-hold-for-20-years/?.tsrc=rss",
+          "score": 0.8176
         },
         {
-          "title": "Amazon inks agreements to support new nuclear development at Pennsylvania facility",
-          "url": "https://www.esgdive.com/news/amazon-vistra-x-energy-agreement-ppa-new-nuclear-development-beaver-valley-pa/886592/?.tsrc=rss",
-          "score": 0.886
+          "title": "The One Number X-Energy Stock Investors Should Watch",
+          "url": "https://www.trefis.com/stock/xe/articles/637553/the-one-number-x-energy-stock-investors-should-watch/2026-12-22?.tsrc=rss",
+          "score": 0.2732
         }
       ]
     },
@@ -521,8 +521,8 @@
       "prob_up": 0.4233,
       "sentiment_norm": 0.3922,
       "final_score": 0.414,
-      "price": 734.88,
-      "change_pct": 1.33,
+      "price": 733.15,
+      "change_pct": 1.09,
       "sparkline": [],
       "headlines": [
         {
