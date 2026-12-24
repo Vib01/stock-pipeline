@@ -1,17 +1,22 @@
 {
-  "last_updated": "2026-12-23T23:50:53Z",
-  "market_status": "closed",
+  "last_updated": "2026-12-24T19:29:40Z",
+  "market_status": "open",
   "rankings": [
     {
       "ticker": "UNH",
       "rank": 1,
-      "prob_up": 0.7821,
-      "sentiment_norm": 0.6657,
-      "final_score": 0.7472,
-      "price": 346.31,
-      "change_pct": 0.57,
+      "prob_up": 0.7758,
+      "sentiment_norm": 0.7332,
+      "final_score": 0.763,
+      "price": 350.35,
+      "change_pct": 1.06,
       "sparkline": [],
       "headlines": [
+        {
+          "title": "UnitedHealth vs. CVS Health: Which Stock Is the Better Bet Now?",
+          "url": "https://finance.yahoo.com/healthcare/articles/unitedhealth-vs-cvs-health-stock-152700494.html?.tsrc=rss",
+          "score": 0.9501
+        },
         {
           "title": "UnitedHealth (UNH) Lost 17 Hedge Fund Holders. One Fund Grew Its Stake Sixfold",
           "url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-unh-lost-17-hedge-233227648.html?.tsrc=rss",
@@ -21,11 +26,6 @@
           "title": "25% Upside for UnitedHealth? Raymond James Thinks So, and Here\u2019s How",
           "url": "https://www.tikr.com/blog/25-upside-for-unitedhealth-raymond-james-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261223-qgf6367j&.tsrc=rss",
           "score": 0.296
-        },
-        {
-          "title": "UnitedHealth Group (UNH) Registers a Bigger Fall Than the Market: Important Facts to Note",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-registers-bigger-215004012.html?.tsrc=rss",
-          "score": 0.2023
         }
       ]
     },
@@ -33,25 +33,25 @@
       "ticker": "NVDA",
       "rank": 2,
       "prob_up": 0.7741,
-      "sentiment_norm": 0.6484,
-      "final_score": 0.7364,
-      "price": 140.81,
-      "change_pct": 3.61,
+      "sentiment_norm": 0.5524,
+      "final_score": 0.7076,
+      "price": 141.83,
+      "change_pct": 0.67,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Nvidia Spent $70 Billion Backing Companies In 2026. What Happens To The AI Boom If It Stops Writing Checks?",
-          "url": "https://www.ibtimes.com/nvidia-ai-investments-chip-demand-2027-3811256?.tsrc=rss",
-          "score": 0.1406
+          "title": "Investors shouldn't obsess over CEOs. Look at Nvidia and American Express.",
+          "url": "https://finance.yahoo.com/video/investors-shouldnt-obsess-over-ceos-look-at-nvidia-and-american-express-183727717.html?.tsrc=rss",
+          "score": -0.5204
         },
         {
-          "title": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
-          "url": "https://finance.yahoo.com/technology/ai/articles/first-ai-cloud-launch-altering-231536254.html?.tsrc=rss",
-          "score": 0.0
+          "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+          "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html?.tsrc=rss",
+          "score": 0.78
         },
         {
-          "title": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
-          "url": "https://investorshub.advfn.com/market-news/article/42315/dow-closes-above-50000-nvidia-rebound-us-china-truce?.tsrc=rss",
+          "title": "Trump says he'll sign sweeping AI chips export bill: Report",
+          "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html?.tsrc=rss",
           "score": 0.0
         }
       ]
@@ -59,54 +59,54 @@
     {
       "ticker": "GOOGL",
       "rank": 3,
-      "prob_up": 0.7858,
-      "sentiment_norm": 0.5993,
-      "final_score": 0.7298,
-      "price": 289.42,
-      "change_pct": -0.63,
+      "prob_up": 0.6415,
+      "sentiment_norm": 0.7562,
+      "final_score": 0.6759,
+      "price": 292.91,
+      "change_pct": 1.16,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/?.tsrc=rss",
-          "score": 0.5994
+          "title": "Not Nvidia. Not Alphabet. Why Micron May Be the Cheapest Artificial Intelligence (AI) Chip Stock Right Now",
+          "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-alphabet-why-micron-cheapest-artificial-intelligence-ai-chip-stock-right-now/?.tsrc=rss",
+          "score": 0.4767
         },
         {
-          "title": "How Solid Is First Solar's 58% Margin?",
-          "url": "https://www.trefis.com/stock/fslr/articles/637961/one-number-that-makes-fslr-a-buy/2026-12-23?.tsrc=rss",
-          "score": -0.1027
+          "title": "Will Nvidia be able to hold on to its growth narrative in 2027?",
+          "url": "https://finance.yahoo.com/video/will-nvidia-be-able-to-hold-on-to-its-growth-narrative-in-2027-183540930.html?.tsrc=rss",
+          "score": 0.78
         },
         {
-          "title": "Alphabet's Waymo Faces $2.5 Million California Penalty",
-          "url": "https://finance.yahoo.com/technology/ai/articles/alphabets-waymo-faces-2-5-211422511.html?.tsrc=rss",
-          "score": 0.1027
+          "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+          "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss",
+          "score": 0.8218
         }
       ]
     },
     {
       "ticker": "JPM",
       "rank": 4,
-      "prob_up": 0.704,
-      "sentiment_norm": 0.6482,
-      "final_score": 0.6872,
-      "price": 308.99,
-      "change_pct": 0.48,
+      "prob_up": 0.6008,
+      "sentiment_norm": 0.6965,
+      "final_score": 0.6295,
+      "price": 311.5,
+      "change_pct": 0.65,
       "sparkline": [],
       "headlines": [
         {
-          "title": "At 93, She Took On JPMorgan Over Trades in Her $80 Million Account. Her Brokers Were Her Own Grandsons. Arbitrators Awarded Her About $19 Million",
-          "url": "https://247wallst.com/personal-finance/2026/12/23/at-93-she-took-on-jpmorgan-over-trades-in-her-80-million-account-her-brokers-were-her-own-grandsons-arbitrators-awarded-her-about-19-million/?.tsrc=rss",
-          "score": 0.7184
+          "title": "Former CFTC Chair: Nothing you do with money is private anymore",
+          "url": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html?.tsrc=rss",
+          "score": 0.3244
         },
         {
-          "title": "JPMorgan Expands Kinexys in Japan: Will Payment Revenues Rise?",
-          "url": "https://finance.yahoo.com/markets/crypto/articles/jpmorgan-expands-kinexys-japan-payment-145500006.html?.tsrc=rss",
-          "score": 0.5267
+          "title": "JPMorgan Calls Palantir a Top 2027 Pick While Michael Burry Shorts It. My Take on Whether You Should Buy PLTR Stock Now",
+          "url": "https://www.barchart.com/story/news/9427015/jpmorgan-calls-palantir-a-top-2027-pick-while-michael-burry-shorts-it-my-take-on-whether-you-should-buy-pltr-stock-now?.tsrc=rss",
+          "score": 0.8462
         },
         {
-          "title": "JPMorgan Stock Down 4.6% YTD: Is It Worth Buying for 2027?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-stock-down-4-6-133500116.html?.tsrc=rss",
-          "score": 0.0387
+          "title": "JPMorgan Names Texas Instruments a Top Semiconductor Stock for 2027",
+          "url": "https://www.barchart.com/story/news/9426286/jpmorgan-names-texas-instruments-a-top-semiconductor-stock-for-2027?.tsrc=rss",
+          "score": 0.2023
         }
       ]
     },
@@ -114,91 +114,145 @@
       "ticker": "COST",
       "rank": 5,
       "prob_up": 0.5505,
-      "sentiment_norm": 0.6263,
-      "final_score": 0.5732,
-      "price": 1046.57,
-      "change_pct": 0.01,
+      "sentiment_norm": 0.6774,
+      "final_score": 0.5886,
+      "price": 1051.81,
+      "change_pct": 0.49,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Costco is bringing lower prices to popular items in 2027",
-          "url": "https://www.thestreet.com/retail/costco-is-bringing-lower-prices-to-popular-items-in-2027?.tsrc=rss",
-          "score": 0.1531
+          "title": "Costco gives members a whole new way to shop",
+          "url": "https://www.thestreet.com/retail/costco-adds-doordash-uber-eats-partners-reshapes-member-experience?.tsrc=rss",
+          "score": 0.2023
         },
         {
-          "title": "Sam's Club quietly drops a discount many members counted on",
-          "url": "https://www.thestreet.com/retail/sams-club-gives-up-its-biggest-edge-over-costco?.tsrc=rss",
-          "score": 0.0
+          "title": "3 Stocks That Deserve a Spot on Wall Street\u2019s Nice List",
+          "url": "https://www.marketbeat.com/articles/3-stocks-that-deserve-a-spot-on-wall-streets-nice-list/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+          "score": 0.9138
         },
         {
-          "title": "COST Sees 90% Global Renewal Rate as Member Loyalty Holds Firm",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cost-sees-90-global-renewal-145100353.html?.tsrc=rss",
-          "score": 0.6757
+          "title": "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/costco-vs-target-retail-stock-111400598.html?.tsrc=rss",
+          "score": 0.9186
+        }
+      ]
+    },
+    {
+      "ticker": "MSFT",
+      "rank": 6,
+      "prob_up": 0.493,
+      "sentiment_norm": 0.7984,
+      "final_score": 0.5846,
+      "price": 466.63,
+      "change_pct": 1.16,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+          "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html?.tsrc=rss",
+          "score": 0.5574
+        },
+        {
+          "title": "OpenAI's Latest Experiment Takes a Surprising Turn",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openais-latest-experiment-takes-surprising-164618673.html?.tsrc=rss",
+          "score": 0.2732
+        },
+        {
+          "title": "Microsoft Has More Demand Than It Can Supply",
+          "url": "https://www.trefis.com/stock/msft/articles/638431/microsoft-has-more-demand-than-it-can-supply/2026-12-24?.tsrc=rss",
+          "score": 0.4026
+        }
+      ]
+    },
+    {
+      "ticker": "BRK-B",
+      "rank": 7,
+      "prob_up": 0.5415,
+      "sentiment_norm": 0.6732,
+      "final_score": 0.581,
+      "price": 587.84,
+      "change_pct": 0.32,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Should You Buy Berkshire Hathaway Stock While Bank Stocks Are in a Bear Market?",
+          "url": "https://www.fool.com/investing/2026/12/24/should-you-buy-berkshire-hathaway-stock-bank-stocks-bear-market/?.tsrc=rss",
+          "score": 0.1406
+        },
+        {
+          "title": "Trump Wants \u201cthe Lowest Interest Rates Anywhere in the World.\u201d Each Point Would Cut Berkshire\u2019s Operating Earnings About 6%",
+          "url": "https://www.tikr.com/blog/trump-wants-the-lowest-interest-rates-anywhere-in-the-world-each-point-would-cut-berkshires-operating-earnings-about-6?ref=yahoofinance&tlnk=yf-261224-c2x9357j&.tsrc=rss",
+          "score": -0.0772
+        },
+        {
+          "title": "A $21 Billion Fund Holds Just 7 Stocks, and 84% of Its Stock Portfolio Is in 3, Including PDD",
+          "url": "https://www.tikr.com/blog/a-21-billion-fund-holds-just-7-stocks-and-84-of-its-stock-portfolio-is-in-3-including-pdd?ref=yahoofinance&tlnk=yf-261224-2fvcpqvq&.tsrc=rss",
+          "score": 0.34
         }
       ]
     },
     {
       "ticker": "AVGO",
-      "rank": 6,
-      "prob_up": 0.5057,
-      "sentiment_norm": 0.6388,
-      "final_score": 0.5456,
-      "price": 399.65,
-      "change_pct": 2.4,
+      "rank": 8,
+      "prob_up": 0.5042,
+      "sentiment_norm": 0.7385,
+      "final_score": 0.5745,
+      "price": 398.38,
+      "change_pct": -0.41,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Which cheap chip stocks are winning out",
-          "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html?.tsrc=rss",
-          "score": 0.25
+          "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/?.tsrc=rss",
+          "score": 0.7003
         },
         {
-          "title": "\u2018Big Short\u2019 Investor Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
-          "url": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c?.tsrc=rss",
-          "score": 0.6249
+          "title": "Michael Burry Buys Broadcom Stock, Calling It a 'Natural Winner' in AI",
+          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-buys-broadcom-stock-173700473.html?.tsrc=rss",
+          "score": 0.743
         },
         {
-          "title": "Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast",
-          "url": "https://finance.yahoo.com/technology/ai/articles/erste-upgrades-broadcom-stock-buy-202253067.html?.tsrc=rss",
-          "score": 0.4404
+          "title": "Michael Burry Is Loading Up on Broadcom, \u201ca Natural Winner as Nvidia\u2019s Reign Fades.\u201d Is He Right?",
+          "url": "https://www.tikr.com/blog/michael-burry-is-loading-up-on-broadcom-a-natural-winner-as-nvidias-reign-fades-is-he-right?ref=yahoofinance&tlnk=yf-261224-5cvvcmg7&.tsrc=rss",
+          "score": 0.8176
         }
       ]
     },
     {
       "ticker": "JNJ",
-      "rank": 7,
-      "prob_up": 0.4747,
-      "sentiment_norm": 0.6356,
-      "final_score": 0.523,
-      "price": 256.17,
-      "change_pct": 0.53,
+      "rank": 9,
+      "prob_up": 0.524,
+      "sentiment_norm": 0.639,
+      "final_score": 0.5585,
+      "price": 257.76,
+      "change_pct": 0.42,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Is Johnson & Johnson Stock A Safe Investment?",
-          "url": "https://www.trefis.com/stock/jnj/articles/638154/is-johnson-johnson-stock-a-safe-investment/2026-12-23?.tsrc=rss",
-          "score": 0.8103
+          "title": "Altria vs. Johnson & Johnson: Which Dividend Stock Pays You More in 10 Years?",
+          "url": "https://www.tikr.com/blog/altria-vs-johnson-johnson-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261224-qc9xx9jc&.tsrc=rss",
+          "score": 0.0
         },
         {
-          "title": "Amgen vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027?",
-          "url": "https://www.fool.com/coverage/better-buy/2026/12/23/amgen-vs-johnson-and-johnson-which-healthcare-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+          "title": "Are You Sure You Understand JNJ Stock's Risk?",
+          "url": "https://www.trefis.com/stock/jnj/articles/638229/are-you-sure-you-understand-jnj-stock-s-risk/2026-12-24?.tsrc=rss",
+          "score": 0.5106
+        },
+        {
+          "title": "Last Shopping Day Before Christmas: 4 Dirt-Cheap Dividend Stocks Wall Street Is Quietly Buying",
+          "url": "https://247wallst.com/investing/2026/12/24/last-shopping-day-before-christmas-4-dirt-cheap-dividend-stocks-wall-street-is-quietly-buying/?.tsrc=rss",
           "score": 0.5719
-        },
-        {
-          "title": "How Many Shares of Johnson & Johnson, Merck or Gilead Sciences Pay $1,000 a Month in Dividends?",
-          "url": "https://www.tikr.com/blog/how-many-shares-of-johnson-johnson-merck-or-gilead-sciences-pay-1000-a-month-in-dividends?ref=yahoofinancedividend&tlnk=yf-261223-xx2vh37q&.tsrc=rss",
-          "score": 0.2023
         }
       ]
     },
     {
       "ticker": "HD",
-      "rank": 8,
-      "prob_up": 0.483,
+      "rank": 10,
+      "prob_up": 0.5192,
       "sentiment_norm": 0.611,
-      "final_score": 0.5214,
-      "price": 331.41,
-      "change_pct": 0.36,
+      "final_score": 0.5468,
+      "price": 332.4,
+      "change_pct": 0.12,
       "sparkline": [],
       "headlines": [
         {
@@ -219,40 +273,40 @@
       ]
     },
     {
-      "ticker": "V",
-      "rank": 9,
-      "prob_up": 0.4334,
-      "sentiment_norm": 0.7255,
-      "final_score": 0.521,
-      "price": 440.76,
-      "change_pct": 0.56,
+      "ticker": "PG",
+      "rank": 11,
+      "prob_up": 0.4798,
+      "sentiment_norm": 0.6102,
+      "final_score": 0.519,
+      "price": 176.49,
+      "change_pct": 0.78,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Why lower-income shoppers are driving holiday spending",
-          "url": "https://finance.yahoo.com/video/why-lower-income-shoppers-are-driving-holiday-spending-144001689.html?.tsrc=rss",
-          "score": 0.8034
+          "title": "Procter & Gamble Gains 20% in 3 Months: Is It Still Worth Buying?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/procter-gamble-gains-20-3-143900198.html?.tsrc=rss",
+          "score": 0.9074
         },
         {
-          "title": "Here\u2019s What Strengthens Visa\u2019s (V) Durable Competitive Position",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/strengthens-visa-v-durable-competitive-182253813.html?.tsrc=rss",
-          "score": 0.1531
+          "title": "Procter & Gamble Is Up Nearly 26% This Year and Has Raised Its Dividend for 70 Straight Years",
+          "url": "https://247wallst.com/investing/2026/12/24/procter-gamble-is-up-nearly-26-this-year-and-has-raised-its-dividend-for-70-straight-years/?.tsrc=rss",
+          "score": 0.1154
         },
         {
-          "title": "Visa (V) Stock May Be Fully Priced On Fresh AI Commerce News",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-stock-may-fully-180934382.html?.tsrc=rss",
-          "score": 0.858
+          "title": "Postbiotic Ferment Lysates Market Forecast to Grow from $1.31 Billion (2026) to $2.19 Billion by 2030, Profiling DSM-Firmenich, IFF, Procter & Gamble & 17 Other Key Players",
+          "url": "https://finance.yahoo.com/healthcare/articles/postbiotic-ferment-lysates-market-forecast-145900081.html?.tsrc=rss",
+          "score": -0.128
         }
       ]
     },
     {
       "ticker": "MA",
-      "rank": 10,
+      "rank": 12,
       "prob_up": 0.3776,
       "sentiment_norm": 0.8055,
       "final_score": 0.506,
-      "price": 673.37,
-      "change_pct": 0.46,
+      "price": 685.49,
+      "change_pct": 1.7,
       "sparkline": [],
       "headlines": [
         {
@@ -273,229 +327,67 @@
       ]
     },
     {
-      "ticker": "PG",
-      "rank": 11,
-      "prob_up": 0.4249,
-      "sentiment_norm": 0.6933,
-      "final_score": 0.5054,
-      "price": 175.13,
-      "change_pct": 0.65,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "Postbiotic Ferment Lysates Market Forecast to Grow from $1.31 Billion (2026) to $2.19 Billion by 2030, Profiling DSM-Firmenich, IFF, Procter & Gamble & 17 Other Key Players",
-          "url": "https://finance.yahoo.com/healthcare/articles/postbiotic-ferment-lysates-market-forecast-145900081.html?.tsrc=rss",
-          "score": -0.128
-        },
-        {
-          "title": "SCHD Beat P&G, Its Biggest Stock, Over Ten Years",
-          "url": "https://www.trefis.com/stock/schd/articles/637330/10-000-in-schd-became-32-600-in-p-g-its-biggest-stock-26-900/2026-12-22?.tsrc=rss",
-          "score": 0.4404
-        },
-        {
-          "title": "Sector Update: Consumer Stocks Edge Higher Pre-Bell Tuesday",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-edge-higher-142033995.html?.tsrc=rss",
-          "score": 0.0
-        }
-      ]
-    },
-    {
-      "ticker": "AAPL",
-      "rank": 12,
-      "prob_up": 0.4765,
-      "sentiment_norm": 0.5561,
-      "final_score": 0.5004,
-      "price": 342.43,
-      "change_pct": 0.3,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "AAPL Stock: Veteran Bank Sees Apple Selling 10 Million iPhone Duos",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aapl-stock-veteran-bank-sees-205515286.html?.tsrc=rss",
-          "score": 0.8176
-        },
-        {
-          "title": "Here\u2019s What Fueled Apple\u2019s (AAPL) Outperformance in Q3",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/fueled-apple-aapl-outperformance-q3-183100989.html?.tsrc=rss",
-          "score": -0.4767
-        },
-        {
-          "title": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
-          "url": "https://www.fool.com/investing/2026/12/23/1-unstoppable-stock-to-buy-before-it-joins-nvidia-alphabet-in-the-3-trillion-club/?.tsrc=rss",
-          "score": 0.0772
-        }
-      ]
-    },
-    {
-      "ticker": "WMT",
+      "ticker": "V",
       "rank": 13,
-      "prob_up": 0.4516,
-      "sentiment_norm": 0.6121,
-      "final_score": 0.4997,
-      "price": 123.35,
-      "change_pct": 0.29,
+      "prob_up": 0.4334,
+      "sentiment_norm": 0.6665,
+      "final_score": 0.5033,
+      "price": 447.41,
+      "change_pct": 1.55,
       "sparkline": [],
       "headlines": [
         {
-          "title": "She\u2019ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old\u2019s Federal Tax by About $5,600",
-          "url": "https://247wallst.com/personal-finance/2026/12/23/shell-sell-half-her-120000-of-walmart-stock-on-december-31-and-the-other-half-on-january-4-those-few-days-will-cut-a-71-year-olds-federal-tax-by-about-5600/?.tsrc=rss",
-          "score": -0.4404
-        },
-        {
-          "title": "Is Walmart (WMT) Stock a Buy Before 2027?",
-          "url": "https://www.fool.com/investing/2026/12/23/is-walmart-wmt-stock-a-buy-before-2027/?.tsrc=rss",
-          "score": 0.4019
-        },
-        {
-          "title": "Should One Number Scare You About Walmart Stock?",
-          "url": "https://www.trefis.com/stock/wmt/articles/637959/should-one-number-scare-you-about-walmart-stock/2026-12-23?.tsrc=rss",
-          "score": 0.2023
-        }
-      ]
-    },
-    {
-      "ticker": "LLY",
-      "rank": 14,
-      "prob_up": 0.4904,
-      "sentiment_norm": 0.5091,
-      "final_score": 0.496,
-      "price": 1329.23,
-      "change_pct": 0.64,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "What Eli Lilly's Worst Falls Did to $500,000",
-          "url": "https://www.trefis.com/stock/lly/articles/638168/what-eli-lilly-s-worst-falls-did-to-500-000/2026-12-23?.tsrc=rss",
-          "score": -0.7876
-        },
-        {
-          "title": "Truist Sees Eli Lilly Stock Reaching $1,708 After 15 Deals in 2026",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/truist-sees-eli-lilly-stock-171941603.html?.tsrc=rss",
+          "title": "Visa Inc. (V) Is a Trending Stock: Facts to Know Before Betting on It",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/visa-inc-v-trending-stock-130008613.html?.tsrc=rss",
           "score": 0.34
         },
         {
-          "title": "Weight Loss Drugs Market Forecast to Grow from $39.18 Billion (2026) to $108.53 Billion by 2030, Profiling Eli Lilly, Novo Nordisk, Roche & 18 Other Key Players",
-          "url": "https://finance.yahoo.com/healthcare/articles/weight-loss-drugs-market-forecast-145800996.html?.tsrc=rss",
-          "score": -0.25
-        }
-      ]
-    },
-    {
-      "ticker": "MSFT",
-      "rank": 15,
-      "prob_up": 0.4593,
-      "sentiment_norm": 0.5635,
-      "final_score": 0.4906,
-      "price": 460.21,
-      "change_pct": 0.36,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "ChatGPT faces backlash over a change to its $20 subscription",
-          "url": "https://www.thestreet.com/investing/chatgpt-faces-backlash-over-a-change-to-its-20-subscription?.tsrc=rss",
-          "score": -0.5859
+          "title": "AI was supposed to slow hiring. But Visa\u2019s heaviest AI users are spending 29 times more on employment and freelancers",
+          "url": "https://finance.yahoo.com/small-business/articles/ai-supposed-slow-hiring-visa-080000706.html?.tsrc=rss",
+          "score": -0.7579
         },
         {
-          "title": "Microsoft CEO flags a costly new threat facing businesses",
-          "url": "https://www.thestreet.com/technology/microsoft-ceo-flags-cybersecurity-ai-attacks?.tsrc=rss",
-          "score": -0.743
-        },
-        {
-          "title": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is \u2018Hamstringing\u2019 Itself on AI Data Centers in Race With China",
-          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-          "score": -0.4329
-        }
-      ]
-    },
-    {
-      "ticker": "BRK-B",
-      "rank": 16,
-      "prob_up": 0.4249,
-      "sentiment_norm": 0.5958,
-      "final_score": 0.4761,
-      "price": 585.42,
-      "change_pct": 0.54,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "Greg Abel Plans to Put His Entire Salary Into Berkshire Stock Every Year. Are Shares Still a Buy?",
-          "url": "https://www.fool.com/investing/2026/12/23/3-underappreciated-reasons-i-m-betting-on-greg-abel-and-berkshire-hathaway/?.tsrc=rss",
-          "score": 0.7089
-        },
-        {
-          "title": "Warren Buffett\u2019s Apple Bet Turned $100,000 Into $1.2 Million. Berkshire\u2019s Stake Was Worth $76 Billion at Last Count",
-          "url": "https://247wallst.com/investing/2026/12/23/warren-buffetts-apple-bet-turned-100000-into-1-2-million-berkshires-stake-was-worth-76-billion-at-last-count/?.tsrc=rss",
-          "score": 0.0
-        },
-        {
-          "title": "Should You Invest $3,000 in the Company Warren Buffett Left Behind -- Berkshire Hathaway (BRKB) Stock -- Right Now?",
-          "url": "https://www.fool.com/investing/2026/12/23/should-invest-usd3000-in-company-warren-buffett-left-behind-berkshire-hathaway-brkb-stock-right-now/?.tsrc=rss",
-          "score": 0.1655
-        }
-      ]
-    },
-    {
-      "ticker": "AMZN",
-      "rank": 17,
-      "prob_up": 0.3452,
-      "sentiment_norm": 0.7139,
-      "final_score": 0.4558,
-      "price": 273.24,
-      "change_pct": 0.01,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "Mamdani's win over Amazon could spark a broader Big Tech battle, Uber veteran says",
-          "url": "https://finance.yahoo.com/markets/article/mamdanis-win-over-amazon-could-spark-a-broader-big-tech-battle-uber-veteran-says-172744030.html?.tsrc=rss",
-          "score": 0.5859
-        },
-        {
-          "title": "Prediction: Here's What a $1,000 Investment in Amazon Could Be Worth by 2036",
-          "url": "https://www.fool.com/investing/2026/12/23/prediction-heres-what-a-1000-investment-in-amazon-could-be-worth-by-2036/?.tsrc=rss",
-          "score": 0.5859
-        },
-        {
-          "title": "Is Now a Good Time to Buy Amazon Stock?",
-          "url": "https://www.fool.com/investing/2026/12/23/is-now-a-good-time-to-buy-amazon-stock/?.tsrc=rss",
-          "score": 0.6868
+          "title": "Here\u2019s What Strengthens Visa\u2019s (V) Durable Competitive Position",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/strengthens-visa-v-durable-competitive-182253813.html?.tsrc=rss",
+          "score": 0.1531
         }
       ]
     },
     {
       "ticker": "META",
-      "rank": 18,
+      "rank": 14,
       "prob_up": 0.4233,
-      "sentiment_norm": 0.5195,
-      "final_score": 0.4522,
-      "price": 730.22,
-      "change_pct": -0.06,
+      "sentiment_norm": 0.6535,
+      "final_score": 0.4923,
+      "price": 736.89,
+      "change_pct": 1.0,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Citi calls 2027 'the year of personal agents' \u2014 and Google, Meta, and Amazon could cash in",
-          "url": "https://finance.yahoo.com/markets/article/citi-calls-2027-the-year-of-personal-agents--and-google-meta-and-amazon-could-cash-in-163938044.html?.tsrc=rss",
-          "score": 0.1779
+          "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+          "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html?.tsrc=rss",
+          "score": 0.5574
         },
         {
-          "title": "Meta Faces a Competition Review Over WhatsApp AI Access in a 500 Million-User Market",
-          "url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-competition-review-over-202711797.html?.tsrc=rss",
-          "score": -0.296
+          "title": "Worrying News For Meta Stock Fans",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/worrying-news-meta-stock-fans-173740537.html?.tsrc=rss",
+          "score": -0.2023
         },
         {
-          "title": "VOX ETF: Almost Half Is Meta and Alphabet",
-          "url": "https://www.trefis.com/stock/vox/articles/638067/vox-etf-almost-half-is-meta-and-alphabet/2026-12-23?.tsrc=rss",
-          "score": 0.0
+          "title": "Meta\u2019s Muse Integration Positions Shopify (SHOP) Over Amazon in Agentic Commerce Infrastructure",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-muse-integration-positions-shopify-164717724.html?.tsrc=rss",
+          "score": -0.4284
         }
       ]
     },
     {
       "ticker": "XOM",
-      "rank": 19,
-      "prob_up": 0.4022,
-      "sentiment_norm": 0.5411,
-      "final_score": 0.4439,
-      "price": 159.18,
-      "change_pct": 0.32,
+      "rank": 15,
+      "prob_up": 0.4392,
+      "sentiment_norm": 0.6037,
+      "final_score": 0.4885,
+      "price": 160.16,
+      "change_pct": 0.48,
       "sparkline": [],
       "headlines": [
         {
@@ -516,29 +408,137 @@
       ]
     },
     {
-      "ticker": "TSLA",
-      "rank": 20,
-      "prob_up": 0.3296,
-      "sentiment_norm": 0.5286,
-      "final_score": 0.3893,
-      "price": 394.02,
-      "change_pct": 0.16,
+      "ticker": "AAPL",
+      "rank": 16,
+      "prob_up": 0.4386,
+      "sentiment_norm": 0.6025,
+      "final_score": 0.4878,
+      "price": 345.67,
+      "change_pct": 0.9,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Tesla delivers its first Cybercab to a private owner",
-          "url": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html?.tsrc=rss",
+          "title": "Apple reclaims title as most valuable company, re-approaches $5T",
+          "url": "https://finance.yahoo.com/video/apple-reclaims-title-as-most-valuable-company-re-approaches-5t-182443138.html?.tsrc=rss",
+          "score": 0.8218
+        },
+        {
+          "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
+          "url": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html?.tsrc=rss",
           "score": 0.0
         },
         {
-          "title": "Tesla delivers first Cybercab to private individual",
-          "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html?.tsrc=rss",
+          "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+          "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html?.tsrc=rss",
+          "score": 0.5574
+        }
+      ]
+    },
+    {
+      "ticker": "WMT",
+      "rank": 17,
+      "prob_up": 0.4202,
+      "sentiment_norm": 0.6448,
+      "final_score": 0.4876,
+      "price": 124.71,
+      "change_pct": 1.09,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Amazon vs. Walmart: The Holiday Shopping Boom Is Heating Up. Which Stock Wins in 2027?",
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/24/amazon-vs-walmart-the-holiday-shopping-boom-is-heating-up-which-stock-wins-in-2027/?.tsrc=rss",
+          "score": 0.8462
+        },
+        {
+          "title": "She\u2019ll Sell Half Her $120,000 of Walmart Stock on December 31 and the Other Half on January 4. Those Few Days Will Cut a 71-Year-Old\u2019s Federal Tax by About $5,600",
+          "url": "https://247wallst.com/personal-finance/2026/12/23/shell-sell-half-her-120000-of-walmart-stock-on-december-31-and-the-other-half-on-january-4-those-few-days-will-cut-a-71-year-olds-federal-tax-by-about-5600/?.tsrc=rss",
+          "score": -0.4404
+        },
+        {
+          "title": "Is Walmart (WMT) Stock a Buy Before 2027?",
+          "url": "https://www.fool.com/investing/2026/12/23/is-walmart-wmt-stock-a-buy-before-2027/?.tsrc=rss",
+          "score": 0.4019
+        }
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "rank": 18,
+      "prob_up": 0.3737,
+      "sentiment_norm": 0.6733,
+      "final_score": 0.4636,
+      "price": 274.21,
+      "change_pct": 0.29,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Why Amazon ultimately had to drop 'Artificial,' the Sam Altman biopic",
+          "url": "https://finance.yahoo.com/video/why-amazon-ultimately-had-to-drop-artificial-the-sam-altman-biopic-142756442.html?.tsrc=rss",
+          "score": -0.4767
+        },
+        {
+          "title": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
+          "url": "https://www.fool.com/investing/2026/12/24/if-you-invest-usd1-000-in-amazon-stock-right-now-here-s-what-it-could-be-worth-in-2036/?.tsrc=rss",
+          "score": 0.8176
+        },
+        {
+          "title": "Amazon and Uber Get Legal Relief Over NYC Delivery Rules",
+          "url": "https://finance.yahoo.com/economy/policy/articles/amazon-uber-legal-relief-over-173841454.html?.tsrc=rss",
+          "score": 0.5778
+        }
+      ]
+    },
+    {
+      "ticker": "LLY",
+      "rank": 19,
+      "prob_up": 0.4025,
+      "sentiment_norm": 0.5809,
+      "final_score": 0.456,
+      "price": 1349.81,
+      "change_pct": 1.37,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Beyond Obesity: How Eli Lilly\u2019s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline",
+          "url": "https://stocktwits.com/news-articles/markets/equity/beyond-obesity-how-eli-lilly-30-b-plus-acquisition-spree-is-reshaping-its-drug-pipeline/cNdlRLzRaJ8?.tsrc=rss",
           "score": 0.0
         },
         {
-          "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html?.tsrc=rss",
-          "score": 0.4754
+          "title": "UBS Names 5 Top Pharma and Biotech Stocks for 2027",
+          "url": "https://finance.yahoo.com/healthcare/articles/ubs-names-5-top-pharma-173818838.html?.tsrc=rss",
+          "score": 0.5267
+        },
+        {
+          "title": "What Could Still Lift Eli Lilly Stock?",
+          "url": "https://www.trefis.com/stock/lly/articles/638263/what-could-still-lift-eli-lilly-stock/2026-12-24?.tsrc=rss",
+          "score": 0.296
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "rank": 20,
+      "prob_up": 0.3387,
+      "sentiment_norm": 0.6425,
+      "final_score": 0.4298,
+      "price": 393.52,
+      "change_pct": -0.1,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Tesla's first Cybercab private owner takes a 'thrilling' inaugural drive",
+          "url": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html?.tsrc=rss",
+          "score": 0.7351
+        },
+        {
+          "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
+          "url": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html?.tsrc=rss",
+          "score": 0.0
+        },
+        {
+          "title": "Tesla's Cybercab turns a $29,990 car into recurring revenue",
+          "url": "https://finance.yahoo.com/video/teslas-cybercab-turns-a-29990-car-into-recurring-revenue-151357054.html?.tsrc=rss",
+          "score": 0.0
         }
       ]
     }
