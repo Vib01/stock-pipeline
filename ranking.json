@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T19:16:46Z",
-  "market_status": "open",
+  "last_updated": "2026-12-25T23:32:17Z",
+  "market_status": "closed",
   "rankings": [
     {
       "ticker": "UNH",
@@ -33,26 +33,26 @@
       "ticker": "NVDA",
       "rank": 2,
       "prob_up": 0.7741,
-      "sentiment_norm": 0.6169,
-      "final_score": 0.7269,
+      "sentiment_norm": 0.6815,
+      "final_score": 0.7463,
       "price": 141.83,
       "change_pct": 0.67,
       "sparkline": [],
       "headlines": [
         {
-          "title": "The 3 Best Stocks to Buy Before the New Year",
-          "url": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/?.tsrc=rss",
-          "score": 0.6369
+          "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+          "url": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/?.tsrc=rss",
+          "score": 0.5994
         },
         {
-          "title": "Dell Is the Real Winner in SpaceX\u2019s Reported $250 Billion Nvidia Order",
-          "url": "https://www.tikr.com/blog/dell-is-the-real-winner-in-spacexs-reported-250-billion-nvidia-order?ref=yahoofinance&tlnk=yf-261225-wh23xgr5&.tsrc=rss",
-          "score": 0.8271
+          "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+          "url": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
+          "score": 0.3818
         },
         {
-          "title": "\u2018We\u2019re Essentially Going to Be Renting the Product,\u2019 Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here\u2019s What It Means for a 65-Year-Old With $150,000 in NVDA",
-          "url": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/?.tsrc=rss",
-          "score": 0.3291
+          "title": "1 Bold Prediction for GE Vernova in 2027",
+          "url": "https://www.fool.com/investing/2026/12/25/1-bold-prediction-for-ge-vernova-in-2027/?.tsrc=rss",
+          "score": 0.3818
         }
       ]
     },
@@ -60,16 +60,16 @@
       "ticker": "GOOGL",
       "rank": 3,
       "prob_up": 0.6415,
-      "sentiment_norm": 0.6395,
-      "final_score": 0.6409,
+      "sentiment_norm": 0.6838,
+      "final_score": 0.6542,
       "price": 292.91,
       "change_pct": 1.16,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Bull of the Day: Marvell Technology (MRVL)",
-          "url": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html?.tsrc=rss",
-          "score": 0.0
+          "title": "Mumbai TV Rental Price List for 2027: Rentomojo's 32-Inch LED From \u20b9458 a Month, Smart LED at \u20b9685, Google TV at \u20b9748 and 55-Inch Samsung Ultra HD at \u20b92,939",
+          "url": "https://finance.yahoo.com/real-estate/articles/mumbai-tv-rental-price-list-224200226.html?.tsrc=rss",
+          "score": 0.886
         },
         {
           "title": "Michael Burry is buying a chip supplier to Google",
@@ -111,8 +111,35 @@
       ]
     },
     {
-      "ticker": "COST",
+      "ticker": "HD",
       "rank": 5,
+      "prob_up": 0.5192,
+      "sentiment_norm": 0.7389,
+      "final_score": 0.5851,
+      "price": 332.4,
+      "change_pct": 0.12,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Home Depot (HD) Stock Looks Fully Valued Following Its 8% Five Year Slide",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-hd-stock-looks-190759794.html?.tsrc=rss",
+          "score": 0.7574
+        },
+        {
+          "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
+          "url": "https://www.fool.com/investing/2026/12/25/home-depot-vs-lowes-which-dividend-stock-better-buy-for-next-decade/?.tsrc=rss",
+          "score": 0.8625
+        },
+        {
+          "title": "Opinion: Mortgage Rates Will \u201cStay Above 7% in 2027.\u201d Home Depot\u2019s Housing Rebound Will Have to Wait",
+          "url": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&tlnk=yf-261225-4x8qx5vv&.tsrc=rss",
+          "score": 0.1531
+        }
+      ]
+    },
+    {
+      "ticker": "COST",
+      "rank": 6,
       "prob_up": 0.5505,
       "sentiment_norm": 0.661,
       "final_score": 0.5837,
@@ -138,96 +165,47 @@
       ]
     },
     {
-      "ticker": "HD",
-      "rank": 6,
-      "prob_up": 0.5192,
-      "sentiment_norm": 0.7309,
-      "final_score": 0.5827,
-      "price": 332.4,
-      "change_pct": 0.12,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
-          "url": "https://www.fool.com/investing/2026/12/25/home-depot-vs-lowes-which-dividend-stock-better-buy-for-next-decade/?.tsrc=rss",
-          "score": 0.8625
-        },
-        {
-          "title": "Opinion: Mortgage Rates Will \u201cStay Above 7% in 2027.\u201d Home Depot\u2019s Housing Rebound Will Have to Wait",
-          "url": "https://www.tikr.com/blog/opinion-mortgage-rates-will-stay-above-7-in-2027-home-depots-housing-rebound-will-have-to-wait?ref=yahoofinance&tlnk=yf-261225-4x8qx5vv&.tsrc=rss",
-          "score": 0.1531
-        },
-        {
-          "title": "Here is What to Know Beyond Why The Home Depot, Inc. (HD) is a Trending Stock",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/know-beyond-why-home-depot-130006965.html?.tsrc=rss",
-          "score": 0.34
-        }
-      ]
-    },
-    {
       "ticker": "BRK-B",
       "rank": 7,
       "prob_up": 0.5415,
-      "sentiment_norm": 0.6537,
-      "final_score": 0.5751,
+      "sentiment_norm": 0.6167,
+      "final_score": 0.564,
       "price": 587.84,
       "change_pct": 0.32,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Forget Alphabet: Berkshire Hathaway's Biggest AI Opportunity Might Be Hiding in Plain Sight",
-          "url": "https://www.fool.com/investing/2026/12/25/forget-alphabet-berkshire-hathaway-s-biggest-ai-opportunity-might-be-hiding-in-plain-sight/?.tsrc=rss",
-          "score": 0.34
+          "title": "Does Greg Abel Know Something That Wall Street Doesn't? The Berkshire Hathaway CEO Is Piling Into a Classically Cycical Stock As Investors Begin to Worry About the Economy",
+          "url": "https://www.fool.com/investing/2026/12/25/does-greg-abel-know-something-that-wall-street-doesn-t-the-berkshire-hathaway-ceo-is-piling-into-a-classically-cycical-stock-as-some-investors-begin-to-worry-about-the-economy/?.tsrc=rss",
+          "score": -0.4404
         },
         {
-          "title": "Is Berkshire Hathaway Stock a Buy Heading Into 2027?",
-          "url": "https://www.fool.com/investing/2026/12/25/is-berkshire-hathaway-stock-a-buy-heading-into-2027/?.tsrc=rss",
-          "score": 0.4767
+          "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
+          "url": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/?.tsrc=rss",
+          "score": 0.7717
         },
         {
-          "title": "Berkshire Hathaway Inc. (BRK.B) is Attracting Investor Attention: Here is What You Should Know",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-inc-brk-b-130006042.html?.tsrc=rss",
+          "title": "Berkshire Hathaway (BRK.B) Stock Still Looks Undervalued Following Its 96% Run",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-brk-b-stock-190711771.html?.tsrc=rss",
           "score": 0.296
         }
       ]
     },
     {
-      "ticker": "JNJ",
-      "rank": 8,
-      "prob_up": 0.524,
-      "sentiment_norm": 0.624,
-      "final_score": 0.554,
-      "price": 257.76,
-      "change_pct": 0.42,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "4 Dividend Stocks That Have Paid Retirees Through Every Recession Since 2000",
-          "url": "https://247wallst.com/investing/2026/12/25/4-dividend-stocks-that-have-paid-retirees-through-every-recession-since-2000/?.tsrc=rss",
-          "score": -0.5709
-        },
-        {
-          "title": "Newell Brands or Johnson & Johnson: Only One Gets My Dividend Dollars for the Next 20 Years",
-          "url": "https://www.tikr.com/blog/newell-brands-or-johnson-johnson-only-one-gets-my-dividend-dollars-for-the-next-20-years?ref=yahoofinancedividend&tlnk=yf-261225-3rqc9g73&.tsrc=rss",
-          "score": 0.0
-        },
-        {
-          "title": "Altria vs. Johnson & Johnson: Which Dividend Stock Pays You More in 10 Years?",
-          "url": "https://www.tikr.com/blog/altria-vs-johnson-johnson-which-dividend-stock-pays-you-more-in-10-years?ref=yahoofinancedividend&tlnk=yf-261224-qc9xx9jc&.tsrc=rss",
-          "score": 0.0
-        }
-      ]
-    },
-    {
       "ticker": "MSFT",
-      "rank": 9,
+      "rank": 8,
       "prob_up": 0.493,
-      "sentiment_norm": 0.678,
-      "final_score": 0.5485,
+      "sentiment_norm": 0.6958,
+      "final_score": 0.5538,
       "price": 466.63,
       "change_pct": 1.16,
       "sparkline": [],
       "headlines": [
+        {
+          "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-fully-valued-following-190740239.html?.tsrc=rss",
+          "score": 0.8516
+        },
         {
           "title": "Opinion: Cyber Names \u201cLike Okta Are Going to Be on the Table.\u201d Microsoft and Alphabet Have the Cash to Buy",
           "url": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h&.tsrc=rss",
@@ -237,17 +215,66 @@
           "title": "Satya Nadella: Cyber Defense Will Be \u201ca Permanent Tax on the World.\u201d Who Collects: Microsoft or Palo Alto?",
           "url": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85&.tsrc=rss",
           "score": 0.34
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "rank": 9,
+      "prob_up": 0.5042,
+      "sentiment_norm": 0.6601,
+      "final_score": 0.551,
+      "price": 398.38,
+      "change_pct": -0.41,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "Should AI Chip Growth Require Action From Broadcom (AVGO) Investors?",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chip-growth-require-action-220749950.html?.tsrc=rss",
+          "score": 0.7579
         },
         {
-          "title": "Sam Altman: OpenAI Has \u201cSubstantially Slowed\u201d Its Capability Gains. That\u2019s a Problem for Microsoft",
-          "url": "https://www.tikr.com/blog/openai-slowdown-microsoft-stock?ref=yahoofinance&tlnk=yf-261225-hc35wqcm&.tsrc=rss",
-          "score": 0.4215
+          "title": "Michael Burry is buying a chip supplier to Google",
+          "url": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier?.tsrc=rss",
+          "score": -0.296
+        },
+        {
+          "title": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
+          "url": "https://www.tikr.com/blog/broadcom-just-gained-32-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-9r4r34w9&.tsrc=rss",
+          "score": 0.6705
+        }
+      ]
+    },
+    {
+      "ticker": "JNJ",
+      "rank": 10,
+      "prob_up": 0.524,
+      "sentiment_norm": 0.5855,
+      "final_score": 0.5424,
+      "price": 257.76,
+      "change_pct": 0.42,
+      "sparkline": [],
+      "headlines": [
+        {
+          "title": "What Is Johnson & Johnson (JNJ) Signaling With Its New Blood Cancer Data?",
+          "url": "https://finance.yahoo.com/healthcare/articles/johnson-johnson-jnj-signaling-blood-220709664.html?.tsrc=rss",
+          "score": -0.6597
+        },
+        {
+          "title": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide",
+          "url": "https://www.fool.com/investing/2026/12/25/if-a-stock-market-crash-is-coming-these-3-healthcare-stocks-are-the-smartest-place-to-hide/?.tsrc=rss",
+          "score": 0.2732
+        },
+        {
+          "title": "4 Dividend Stocks That Have Paid Retirees Through Every Recession Since 2000",
+          "url": "https://247wallst.com/investing/2026/12/25/4-dividend-stocks-that-have-paid-retirees-through-every-recession-since-2000/?.tsrc=rss",
+          "score": -0.5709
         }
       ]
     },
     {
       "ticker": "PG",
-      "rank": 10,
+      "rank": 11,
       "prob_up": 0.4798,
       "sentiment_norm": 0.6775,
       "final_score": 0.5391,
@@ -273,42 +300,20 @@
       ]
     },
     {
-      "ticker": "AVGO",
-      "rank": 11,
-      "prob_up": 0.5042,
-      "sentiment_norm": 0.6052,
-      "final_score": 0.5345,
-      "price": 398.38,
-      "change_pct": -0.41,
-      "sparkline": [],
-      "headlines": [
-        {
-          "title": "Michael Burry is buying a chip supplier to Google",
-          "url": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier?.tsrc=rss",
-          "score": -0.296
-        },
-        {
-          "title": "Broadcom Just Gained 32% in a Month: Take Profits, or Buy More?",
-          "url": "https://www.tikr.com/blog/broadcom-just-gained-32-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-9r4r34w9&.tsrc=rss",
-          "score": 0.6705
-        },
-        {
-          "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
-          "url": "https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/?.tsrc=rss",
-          "score": -0.0772
-        }
-      ]
-    },
-    {
       "ticker": "AAPL",
       "rank": 12,
       "prob_up": 0.4386,
-      "sentiment_norm": 0.6646,
-      "final_score": 0.5064,
+      "sentiment_norm": 0.6834,
+      "final_score": 0.512,
       "price": 345.67,
       "change_pct": 0.9,
       "sparkline": [],
       "headlines": [
+        {
+          "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+          "url": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/?.tsrc=rss",
+          "score": 0.6705
+        },
         {
           "title": "Tech Tops 40% of the Market, Craig Johnson Says. That\u2019s \u201cOnly Happened One Other Time.\u201d Nvidia and Apple Should Worry",
           "url": "https://www.tikr.com/blog/tech-tops-40-of-the-market-craig-johnson-says-thats-only-happened-one-other-time-nvidia-and-apple-should-worry?ref=yahoofinance&tlnk=yf-261225-4g248pfc&.tsrc=rss",
@@ -318,11 +323,6 @@
           "title": "Apple Could \u201cBecome the Kings of Local AI,\u201d Says Hugging Face\u2019s CEO. That\u2019s Why It Can Skip the Capex Race",
           "url": "https://www.tikr.com/blog/apple-could-become-the-kings-of-local-ai-says-hugging-faces-ceo-thats-why-it-can-skip-the-capex-race?ref=yahoofinance&tlnk=yf-261225-mjhcp799&.tsrc=rss",
           "score": 0.1779
-        },
-        {
-          "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-          "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217?.tsrc=rss",
-          "score": 0.0516
         }
       ]
     },
@@ -337,6 +337,11 @@
       "sparkline": [],
       "headlines": [
         {
+          "title": "Walmart\u2019s pricing controversy is now under federal scrutiny",
+          "url": "https://www.thestreet.com/retail/walmart-ftc-personalized-pricing-inquiry?.tsrc=rss",
+          "score": 0.0
+        },
+        {
           "title": "MAKSY vs. WMT: Which Stock Is the Better Value Option?",
           "url": "https://finance.yahoo.com/markets/stocks/articles/maksy-vs-wmt-stock-better-154003411.html?.tsrc=rss",
           "score": 0.8738
@@ -345,38 +350,33 @@
           "title": "Most major retailers are closed on Christmas, but not these",
           "url": "https://www.thestreet.com/retail/stores-open-closed-christmas-2026?.tsrc=rss",
           "score": 0.296
-        },
-        {
-          "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
-          "url": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot?.tsrc=rss",
-          "score": -0.5267
         }
       ]
     },
     {
-      "ticker": "XOM",
+      "ticker": "META",
       "rank": 14,
-      "prob_up": 0.4392,
-      "sentiment_norm": 0.6037,
-      "final_score": 0.4885,
-      "price": 160.16,
-      "change_pct": 0.48,
+      "prob_up": 0.4233,
+      "sentiment_norm": 0.6512,
+      "final_score": 0.4916,
+      "price": 736.89,
+      "change_pct": 1.0,
       "sparkline": [],
       "headlines": [
         {
-          "title": "ExxonMobil Holdings Corporation (XOM) is Attracting Investor Attention: Here is What You Should Know",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-corporation-xom-attracting-130005753.html?.tsrc=rss",
+          "title": "Billionaire George Soros\u2019 Fund Increased Its Stake in One Magnificent Seven Stock by 596% While Cutting Another by 26%",
+          "url": "https://247wallst.com/investing/2026/12/25/billionaire-george-soros-fund-increased-its-stake-in-one-magnificent-seven-stock-by-596-while-cutting-another-by-26/?.tsrc=rss",
           "score": 0.6705
         },
         {
-          "title": "How Investors Are Reacting To ExxonMobil Stock Papua LNG Approval",
-          "url": "https://finance.yahoo.com/energy/articles/investors-reacting-exxonmobil-stock-papua-200805106.html?.tsrc=rss",
-          "score": 0.7096
+          "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
+          "url": "https://247wallst.com/investing/2026/12/25/anthropic-is-now-worth-more-than-meta-with-15-of-its-revenue/?.tsrc=rss",
+          "score": 0.3182
         },
         {
-          "title": "Will ExxonMobil's Papua LNG Project Boost Its Long-Term LNG Growth?",
-          "url": "https://finance.yahoo.com/energy/articles/exxonmobils-papua-lng-project-boost-154800643.html?.tsrc=rss",
-          "score": 0.6486
+          "title": "Opinion: AI Debt Issuance Has \u201cFinished With the First Period\u201d of Three. Expect Far More Bonds From Meta and Oracle",
+          "url": "https://www.tikr.com/blog/opinion-ai-debt-issuance-has-finished-with-the-first-period-of-three-expect-far-more-bonds-from-meta-and-oracle?ref=yahoofinance&tlnk=yf-261225-wxr4x8w5&.tsrc=rss",
+          "score": -0.3612
         }
       ]
     },
@@ -384,8 +384,8 @@
       "ticker": "MA",
       "rank": 15,
       "prob_up": 0.3776,
-      "sentiment_norm": 0.735,
-      "final_score": 0.4849,
+      "sentiment_norm": 0.7515,
+      "final_score": 0.4898,
       "price": 685.49,
       "change_pct": 1.7,
       "sparkline": [],
@@ -408,29 +408,29 @@
       ]
     },
     {
-      "ticker": "META",
+      "ticker": "XOM",
       "rank": 16,
-      "prob_up": 0.4233,
-      "sentiment_norm": 0.6252,
-      "final_score": 0.4839,
-      "price": 736.89,
-      "change_pct": 1.0,
+      "prob_up": 0.4392,
+      "sentiment_norm": 0.6037,
+      "final_score": 0.4885,
+      "price": 160.16,
+      "change_pct": 0.48,
       "sparkline": [],
       "headlines": [
         {
-          "title": "Anthropic Is Now Worth More Than Meta With 15% of Its Revenue",
-          "url": "https://247wallst.com/investing/2026/12/25/anthropic-is-now-worth-more-than-meta-with-15-of-its-revenue/?.tsrc=rss",
-          "score": 0.3182
+          "title": "ExxonMobil Holdings Corporation (XOM) is Attracting Investor Attention: Here is What You Should Know",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/exxonmobil-holdings-corporation-xom-attracting-130005753.html?.tsrc=rss",
+          "score": 0.6705
         },
         {
-          "title": "Opinion: AI Debt Issuance Has \u201cFinished With the First Period\u201d of Three. Expect Far More Bonds From Meta and Oracle",
-          "url": "https://www.tikr.com/blog/opinion-ai-debt-issuance-has-finished-with-the-first-period-of-three-expect-far-more-bonds-from-meta-and-oracle?ref=yahoofinance&tlnk=yf-261225-wxr4x8w5&.tsrc=rss",
-          "score": -0.3612
+          "title": "How Investors Are Reacting To ExxonMobil Stock Papua LNG Approval",
+          "url": "https://finance.yahoo.com/energy/articles/investors-reacting-exxonmobil-stock-papua-200805106.html?.tsrc=rss",
+          "score": 0.7096
         },
         {
-          "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
-          "url": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203?.tsrc=rss",
-          "score": 0.3818
+          "title": "Will ExxonMobil's Papua LNG Project Boost Its Long-Term LNG Growth?",
+          "url": "https://finance.yahoo.com/energy/articles/exxonmobils-papua-lng-project-boost-154800643.html?.tsrc=rss",
+          "score": 0.6486
         }
       ]
     },
@@ -465,12 +465,17 @@
       "ticker": "LLY",
       "rank": 18,
       "prob_up": 0.4025,
-      "sentiment_norm": 0.5977,
-      "final_score": 0.461,
+      "sentiment_norm": 0.6394,
+      "final_score": 0.4736,
       "price": 1349.81,
       "change_pct": 1.37,
       "sparkline": [],
       "headlines": [
+        {
+          "title": "Not Eli Lilly. Not Novo Nordisk. This Could Be the Biggest Winner of the Next Wave of Obesity Drugs",
+          "url": "https://www.fool.com/investing/2026/12/25/not-eli-lilly-not-novo-nordisk-this-could-be-the-biggest-winner-of-the-next-wave-of-obesity-drugs/?.tsrc=rss",
+          "score": 0.5859
+        },
         {
           "title": "Eli Lilly (LLY) Surpasses Market Returns: Some Facts Worth Knowing",
           "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-lly-surpasses-market-214506871.html?.tsrc=rss",
@@ -480,11 +485,6 @@
           "title": "Beyond Obesity: How Eli Lilly\u2019s $30B-Plus Acquisition Spree Is Reshaping Its Drug Pipeline",
           "url": "https://stocktwits.com/news-articles/markets/equity/beyond-obesity-how-eli-lilly-30-b-plus-acquisition-spree-is-reshaping-its-drug-pipeline/cNdlRLzRaJ8?.tsrc=rss",
           "score": 0.0
-        },
-        {
-          "title": "UBS Names 5 Top Pharma and Biotech Stocks for 2027",
-          "url": "https://finance.yahoo.com/healthcare/articles/ubs-names-5-top-pharma-173818838.html?.tsrc=rss",
-          "score": 0.5267
         }
       ]
     },
@@ -492,12 +492,17 @@
       "ticker": "AMZN",
       "rank": 19,
       "prob_up": 0.3737,
-      "sentiment_norm": 0.6405,
-      "final_score": 0.4537,
+      "sentiment_norm": 0.6449,
+      "final_score": 0.4551,
       "price": 274.21,
       "change_pct": 0.29,
       "sparkline": [],
       "headlines": [
+        {
+          "title": "Amazon.com (AMZN) Cancels $45 Million Sam Altman Biopic",
+          "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-cancels-45-220707874.html?.tsrc=rss",
+          "score": -0.4404
+        },
         {
           "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
           "url": "https://247wallst.com/investing/2026/12/25/new-nancy-pelosi-a-congresswoman-just-disclosed-3013-stock-trades-at-once/?.tsrc=rss",
@@ -507,11 +512,6 @@
           "title": "Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?",
           "url": "https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/?.tsrc=rss",
           "score": 0.3182
-        },
-        {
-          "title": "Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?",
-          "url": "https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203?.tsrc=rss",
-          "score": 0.3818
         }
       ]
     },
